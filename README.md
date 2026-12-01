@@ -15,6 +15,19 @@
 
 ---
 
+## 系统架构
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/architecture-light.svg">
+  <img alt="rag-eval-gate 系统架构总览" src="docs/assets/architecture-light.svg" width="100%">
+</picture>
+
+> 核心链路：原生 Web 控制台与 CLI 接入 FastAPI 同步引擎；检索与流式问答全走只读不可变内存快照，域外问题零 LLM 调用直接拒答，仅在未拒答且配置 `RAG_LLM_*` 时调用外部模型；基准库只读保护与演示库物理隔离，评测结果落盘为确定性 ZIP 证据包并支持 SHA-256 + 逐题重算双层验签。  
+> 在线体验交互式版本（支持 3 条导览视角、深浅切换与 GitHub 源码行号跳转）：[打开交互式架构图](https://dawn-ouyang.github.io/rag-eval-gate/architecture.html)
+
+---
+
 ## 核心功能
 
 ### 1. 多格式文档入库与双知识库隔离
@@ -134,12 +147,13 @@ rag-eval-gate/
 ├── data/                     # 基准题库（bench_200 / dev_40）、基线与语料元数据
 ├── scripts/                  # 语料拉取、题库校验与在线 API 冒烟脚本
 ├── tests/                    # 离线单测、API/并发测试与静态守卫
-├── docs/                     # 实验报告与动手微实验文档
+├── docs/                     # 系统架构图（SVG / 交互式 HTML）、实验报告与动手微实验文档
 ├── Dockerfile
 ├── docker-compose.yml
 └── .env.example
 ```
 
+- 在线交互式架构图：[https://dawn-ouyang.github.io/rag-eval-gate/architecture.html](https://dawn-ouyang.github.io/rag-eval-gate/architecture.html)
 - 实验记录与指标详情：[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)
 - 动手微实验教程：[docs/LAB_GUIDE.md](docs/LAB_GUIDE.md)
 - 第三方语料许可说明：[data/corpus/NOTICE.md](data/corpus/NOTICE.md)

@@ -1,0 +1,41 @@
+{
+  "strategy": "hybrid_rerank",
+  "source_run_id": "20261128T042005Z-hybrid_rerank",
+  "dataset_sha256": "b37d5ed0bdafa6a8ac5550d8b5d1aad8f32a7031a5decbaa2959c91fe11a6eb1",
+  "metrics": {
+    "by_category": {
+      "exact_term": {
+        "mrr_at_5": 0.847619,
+        "n": 70,
+        "recall_at_5": 0.957143,
+        "refusal_accuracy": 1.0
+      },
+      "multi_point": {
+        "mrr_at_5": 0.8525,
+        "n": 40,
+        "recall_at_5": 0.8,
+        "refusal_accuracy": 1.0
+      },
+      "paraphrase": {
+        "mrr_at_5": 0.583333,
+        "n": 70,
+        "recall_at_5": 0.728571,
+        "refusal_accuracy": 0.828571
+      },
+      "refusal": {
+        "mrr_at_5": 0.0,
+        "n": 20,
+        "recall_at_5": 0.0,
+        "refusal_accuracy": 1.0
+      }
+    },
+    "error_rate": 0.0,
+    "false_refusal_rate": 0.066667,
+    "mrr_at_5": 0.745926,
+    "n_answerable": 180,
+    "n_refusal": 20,
+    "n_total": 200,
+    "recall_at_5": 0.833333,
+    "refusal_accuracy": 1.0
+  }
+}

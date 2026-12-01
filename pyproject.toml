@@ -1,0 +1,25 @@
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13"]
+build-backend = "uv_build"
+
+[project]
+name = "rag-eval-gate"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi==0.162.5", "uvicorn==0.54.0", "pydantic==2.14.4",
+    "numpy==2.2.6", "pyyaml==6.0.4", "httpx==0.29.0",
+    "fastembed==0.9.1", "onnxruntime==1.23.2",
+    "pypdf==7.2.0", "python-multipart==0.0.32",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "pytest-cov==7.1.0"]
+
+[project.scripts]
+rag-gate = "rag_eval_gate.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["live: 真实在线大模型端到端实测（默认跳过，需显式使用 -m live 运行）"]

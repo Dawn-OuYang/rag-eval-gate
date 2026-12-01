@@ -1,0 +1,2220 @@
+{
+  "total_docs": 246,
+  "total_bytes": 1322839,
+  "files": [
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/additional-responses.md",
+      "sha256": "409e05a2cb25c09f204fd9d11cc24f9a15e7aa6e980c3869045294ec6d34fac8",
+      "bytes": 8297
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/additional-status-codes.md",
+      "sha256": "6751cbf279ccc0a900b550117fd8ab86e4b3feb048ea578ce75fa3721468f3ab",
+      "bytes": 1860
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/advanced-dependencies.md",
+      "sha256": "99c16c2990ccf6a31f0a669ba7a60431d64e96fa8bb29809af4cbb2ada3f9458",
+      "bytes": 1943
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/async-tests.md",
+      "sha256": "22e97c7d4a6490edfb01303e751a5e2843c7be5366d9235c63983c3d05121a0e",
+      "bytes": 3960
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/behind-a-proxy.md",
+      "sha256": "e64343455145cb303f550c807e229fde57e44d01c0b54a099a25321a7abfc940",
+      "bytes": 10517
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/custom-response.md",
+      "sha256": "43338db365716fc83c88814d529feb0f1625e7a45e676b234655d5b8c274ce5a",
+      "bytes": 7687
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/dataclasses.md",
+      "sha256": "371ea872311d17871e57c62e758df76b01766b7317b532321ef4aeef7d36ecbf",
+      "bytes": 3784
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/events.md",
+      "sha256": "a5c4aa78a51425c4c71f405b4e06d3c7bacd41a52812fb2c904dd387c54020ad",
+      "bytes": 7173
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/generate-clients.md",
+      "sha256": "0b496cc5a4fd7559ec759a3ad003acaba9a437794b765c36382034cfe3d5188e",
+      "bytes": 8711
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/index.md",
+      "sha256": "20a60e702b0ea9b6b684c14a9e5fff4ea934308643a3ad85ab5720bce072c558",
+      "bytes": 770
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/middleware.md",
+      "sha256": "212f948171f972a739d06cf28529bcc38f1bb314034f8b63d846e79dad41b74c",
+      "bytes": 3547
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/openapi-callbacks.md",
+      "sha256": "5ee9b358f036b0eb5d2d36b67381b2615acd261519c0f7e078f181b61e03e5e6",
+      "bytes": 6624
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/openapi-webhooks.md",
+      "sha256": "75a6e98882f9490b8f2d6397f3936ee63c6e7f69f2ce2b7c875e33ff63b0a298",
+      "bytes": 2945
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/path-operation-advanced-configuration.md",
+      "sha256": "a99db7025775100451b12e134a5d6e7bbfd54192e287c33c13774793675eaa6f",
+      "bytes": 1876
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/response-change-status-code.md",
+      "sha256": "abbfa0a204fb738fdc502a1d137e67c4d3d4f2be6118bee26cce29ee0c91fe50",
+      "bytes": 1449
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/response-cookies.md",
+      "sha256": "55d241686c51b005e78b0efc5b513f2b03481b4f183bde339e56c73459660e39",
+      "bytes": 2100
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/response-directly.md",
+      "sha256": "1ce48e515035f089d1996f5418e32df5ecb2177578141a4500e7172cf0f5c8e6",
+      "bytes": 3121
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/response-headers.md",
+      "sha256": "845090f0da62df2a301f688866819a131ea905d17c2f28314ce2ba94fbcf589f",
+      "bytes": 2027
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/security/http-basic-auth.md",
+      "sha256": "57a7f30a2c5877012c8112e8b049e4c3282eef595c7d219cb09fe272c1a37cb2",
+      "bytes": 4307
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/security/index.md",
+      "sha256": "c0ea8470ac39b52bdb99b40f882138226b5e3c1391e40eb32bff45377ea4aed9",
+      "bytes": 605
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/security/oauth2-scopes.md",
+      "sha256": "ac641dfdedf276f1c00c51f29eb11d476dc96e38f408fb1eaf5c0ed092206f49",
+      "bytes": 11886
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/settings.md",
+      "sha256": "ca89787d8625064a1a9be6c26c91ee49547c93da3af8481c0e831fb118f3ba53",
+      "bytes": 12962
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/sub-applications.md",
+      "sha256": "5ed064a7f6f23343192aac226731872c8e6412cdb5428b4e1876ad2141a572de",
+      "bytes": 2450
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/templates.md",
+      "sha256": "3e7fd6547cb612b373ec49d84628f38ebebcdd87ba14b13f3efa03ec14114aa5",
+      "bytes": 2794
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/testing-dependencies.md",
+      "sha256": "4cfe1912742b7575c0ac7c8707cdae2cdad32dd7ce982044fe23a56db4e9d883",
+      "bytes": 1911
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/testing-websockets.md",
+      "sha256": "8bc10c1f3cc5d1ac60bba714c95f7dcb2e826d51534da21c9bc960ffa2c02720",
+      "bytes": 397
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/using-request-directly.md",
+      "sha256": "f11707099b0068da14fd9b8e7124690caecfa2f0e60cca33e19a5573186716ae",
+      "bytes": 1992
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/websockets.md",
+      "sha256": "f34435b2fb1d0a79216bfef1d67064dacaa4fee91fd9364fbc61dbe079540c3e",
+      "bytes": 5171
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/advanced/wsgi.md",
+      "sha256": "7e10b24977bb94e4fe74fc51178f7fd461eb71dd865dc980668e4b6028734a34",
+      "bytes": 1197
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/async.md",
+      "sha256": "bf775a5734b1493d5480e7b93d721b515bfa2010db63e0e6066e1eb3240689f4",
+      "bytes": 22108
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/benchmarks.md",
+      "sha256": "771029a54bdd4627e6a689e6ddb2ff28cedb167ff46431018221cc7318f5cae1",
+      "bytes": 3483
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/deployment/cloud.md",
+      "sha256": "dcfffafd5d435475888f1f6b765026782a874c411799035fa9c1b340cc89e646",
+      "bytes": 990
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/deployment/concepts.md",
+      "sha256": "128c4113624416a7a5bc5ba28aa87fa09cddf0eb29f1850e1a87015d2c346615",
+      "bytes": 16598
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/deployment/docker.md",
+      "sha256": "2fdef3adc1e959f51bd7f6ef039b7b31aa260ddf7abadd826ef33f31bce979e0",
+      "bytes": 31981
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/deployment/https.md",
+      "sha256": "a784100459f5eb281a4d65b2047818b8faeb63c6905ed1aca525f480ab62159e",
+      "bytes": 10910
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/deployment/index.md",
+      "sha256": "a33c0ecb04780c7333df1e2298b5a357e01c48af2f7da5f355c16ef79020db04",
+      "bytes": 1092
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/deployment/manually.md",
+      "sha256": "278ea6b6993dea2cfcbb41118f4648ec680d8138c432d36dd5d6c9c11d1ee360",
+      "bytes": 4664
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/deployment/server-workers.md",
+      "sha256": "72cdb766729bf45084f2a31c4163bb296565be1e669508c55b9b496a215b5a1d",
+      "bytes": 8861
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/deployment/versions.md",
+      "sha256": "6512f92dcca8fea48d1a05aa96900b7bae804be0a931b8bbf6886d22ac5987a2",
+      "bytes": 3132
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/environment-variables.md",
+      "sha256": "2148e2892cdac6b6642803b14d2be14045eea830c7a055b7a709cedbe7a15de3",
+      "bytes": 8165
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/fastapi-cli.md",
+      "sha256": "c9d2c864d587d06da512ee06ae6e7b547cb688f17be83d861aa24ad5a48c3544",
+      "bytes": 4902
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/features.md",
+      "sha256": "16374d3f65cc8e2865e13c468a89ce7e254768b8948d1944ed1f4b23b4b38818",
+      "bytes": 9133
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/help-fastapi.md",
+      "sha256": "6ed3f7950ff517f619133c2cdc99b42fc9629b1120498cd54432dab7430309c4",
+      "bytes": 7543
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/history-design-future.md",
+      "sha256": "c7d310c4fe8c03065195b2072e848a517b5a8425c50aee6f8c64a8debc1190e1",
+      "bytes": 4193
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/how-to/configure-swagger-ui.md",
+      "sha256": "0f7d67a2c3a18362fbe24c4945da4b471d30efbbc31e4f6cc362b60c80b7badf",
+      "bytes": 2631
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/how-to/general.md",
+      "sha256": "f5a7ba08ae15ee08f123145693624fe16ecc49fdaac18c30c58eb07acfce546f",
+      "bytes": 2139
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/how-to/index.md",
+      "sha256": "c9156f30d0083c47ab7b31da2121a14cabd20c1d1b15b051b9f31d97b4c07b11",
+      "bytes": 558
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/index.md",
+      "sha256": "4e36a3333d517327115573ef9ae032e600c408aac5d694e47c87662d88eacec5",
+      "bytes": 18696
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/project-generation.md",
+      "sha256": "399d9f7827df28b0986cfa42194585ec02fedd99ad8f04ad11aa8fc5619ef436",
+      "bytes": 1831
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/python-types.md",
+      "sha256": "cac186f73b986749096ae17b3d64dd7cc8a6002c135b80deca1cc74654e9680e",
+      "bytes": 8552
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/background-tasks.md",
+      "sha256": "019da6afe0a9899a69d8f46bbfd0e3afe9ed96ed8094df4b445470574584e866",
+      "bytes": 4794
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/bigger-applications.md",
+      "sha256": "5a7708fd8035690c49a76735b6079955fcaf759fde1ef5640d7b080d996fa688",
+      "bytes": 18865
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/body-fields.md",
+      "sha256": "b06561ddce312d33a6624959a2b560386240ec4a0bee29c0eae07d191c0c9d82",
+      "bytes": 1689
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/body-multiple-params.md",
+      "sha256": "b3b7073f78979902a062816c912fc680d50975b8533fdcdd370e72ddc6d203bf",
+      "bytes": 4762
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/body-nested-models.md",
+      "sha256": "15bb4fd4127b449351e7ab7f8e9e6dbd806168a1fa8638988c781f027cff6fd2",
+      "bytes": 6832
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/body-updates.md",
+      "sha256": "43b45e2c642dfc932c74379b4add3f563dd338b81496b916d60cbaceee8e32fb",
+      "bytes": 3620
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/body.md",
+      "sha256": "52e165e28df61ade73230aa1ba16aaa37911e60969dc18a607b1379d734b658d",
+      "bytes": 5669
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/cookie-param-models.md",
+      "sha256": "7a6d51434187ee99df1aad7c1d1e3efe47352e5ec62412ea1fe1320daa6f1f17",
+      "bytes": 3045
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/cookie-params.md",
+      "sha256": "7f170fd2a63b08cdd34cd81907f27a22d11556a07a809b3abb47a5b39d34519b",
+      "bytes": 888
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/cors.md",
+      "sha256": "176ab1305b6601c0022e1e3b8bf27c487ddea79c689821928e37b5230895ff84",
+      "bytes": 4565
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/debugging.md",
+      "sha256": "3529e2298c85a0921ed76900c4424cebbf68e25c95d65a0092c835fd50698cd3",
+      "bytes": 2393
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/dependencies/classes-as-dependencies.md",
+      "sha256": "a94f1c679d97f78a3897c477369141ceefb297bbabcce47f34db2441cbe6bba5",
+      "bytes": 5471
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/dependencies/dependencies-in-path-operation-decorators.md",
+      "sha256": "6d1799b106692c9e9b366a5bc6cae14295f6e9f28738838fe891f9f1093642b2",
+      "bytes": 2710
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/dependencies/dependencies-with-yield.md",
+      "sha256": "7e7e5c9211c78d987c2400c756cbd3f3172991b52f47d3ef2725cde54c2be9a5",
+      "bytes": 11616
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/dependencies/global-dependencies.md",
+      "sha256": "884ade1114e4009a926143ef2ff5f9f2d0a326c477a1e632aca2747de17f8d08",
+      "bytes": 936
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/dependencies/index.md",
+      "sha256": "579e00bf100e73289a6b1af0c882605968de2d4c3452dffea21a6cd88cb1046b",
+      "bytes": 7122
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/dependencies/sub-dependencies.md",
+      "sha256": "14029b9e739990432169c2b2f11bec70eb14cf91c7f8f40f801e2f43df52e56f",
+      "bytes": 3240
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/encoder.md",
+      "sha256": "b93e78ccdaa2e3eb0caf3d8695ab5feb501834a311d55b5258301cb36d273272",
+      "bytes": 1588
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/extra-data-types.md",
+      "sha256": "b0f79726783a9d3d5ccdf36493c0e07b3884487d9530704a5ea65942fa2b5cb2",
+      "bytes": 2563
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/extra-models.md",
+      "sha256": "7c08bfb9a6976d7f5f0b0ee6b6589b5559f86daa996d233050c97ab1fcff4585",
+      "bytes": 5882
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/first-steps.md",
+      "sha256": "12dcbd1710cda18b8937c8efc153e00e26955810dd95e05aeefe737eea94f24f",
+      "bytes": 9177
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/handling-errors.md",
+      "sha256": "11bb0999a7d835718dd9ffcc3bfd09de9938c33be5ce0db72235f4a593565d88",
+      "bytes": 8425
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/header-param-models.md",
+      "sha256": "8cff889e2a0c1667e815fb1ccb0f1c7162f40ddc9ad856a6fd23753286c136ef",
+      "bytes": 1759
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/header-params.md",
+      "sha256": "cca459adfd0cf8919e10cb4a73556cfac347d715c22428ef5341e99a135cc5fc",
+      "bytes": 2546
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/index.md",
+      "sha256": "5c0d9f16bd5c33738f36019843e7e9cc0826130a297b313c2e72a6cd5e4d0865",
+      "bytes": 2493
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/metadata.md",
+      "sha256": "92ee3b4f5d00055c4da7cd69206f6cd286af24f1e8114dc9b4242a006f06fbb5",
+      "bytes": 4650
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/middleware.md",
+      "sha256": "313b923fad44e0325cd5aa030476230adcdccc63b8c729cbfe069a5a06725cf9",
+      "bytes": 2709
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/path-operation-configuration.md",
+      "sha256": "29c5249e03c77d0ab6058cb25fdb2faf40ba8d482e5c3894e30875d786e17b49",
+      "bytes": 3297
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/path-params-numeric-validations.md",
+      "sha256": "a59932092ad047da9adae62bb444d38befe1528480200ecc952188f829ca7b4d",
+      "bytes": 4673
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/path-params.md",
+      "sha256": "7a1e6cf533b172c05019b46ed84a0fb60fccd3d6fe04c19aafea8bdbbfb58405",
+      "bytes": 7601
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/query-param-models.md",
+      "sha256": "c2690e28e076800447e87cbfacef0dd92f03b28c86ddc362eacafec041b48b92",
+      "bytes": 2093
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/query-params-str-validations.md",
+      "sha256": "247bf46459c7f52d3b94efed3245af967bb624d89bc462d0f1a859fe1b7c4436",
+      "bytes": 7912
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/query-params.md",
+      "sha256": "4f6f8e60d46b83765b842e20af9d43936bb88223a1f4c6413d2eba2f480a3cc1",
+      "bytes": 4422
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/request-files.md",
+      "sha256": "22d60ddb5f2739f534a6d9fde1519d623574532a2f96ef3e6724104dc3dacab3",
+      "bytes": 6446
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/request-form-models.md",
+      "sha256": "0db38b081805c203e097cdbe601e17743d9b71d87e13bc8d64eda02cab2fdbef",
+      "bytes": 2122
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/request-forms-and-files.md",
+      "sha256": "2b73d99ebe64dc69eeb619fb04c7e71751d202251a3d248f61ac545bd11587e3",
+      "bytes": 1125
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/request-forms.md",
+      "sha256": "7142fcbea2b82a051ba15b19645161012ba50b883273512e66085ace4afaf6b1",
+      "bytes": 2192
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/response-model.md",
+      "sha256": "ce4e88b881ad155d87f49b90c091b1e055025ad280cf1d0d09e9b9f6303d3de5",
+      "bytes": 7086
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/response-status-code.md",
+      "sha256": "6dfda84f349f63495ce4b459fd40e60e168240559c1ec403b7c92d06986083ef",
+      "bytes": 3721
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/schema-extra-example.md",
+      "sha256": "1fc4a554a5848dc708cad481f857de1e40a6ef0611b8d5b99ba8d164757d9c36",
+      "bytes": 2490
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/security/first-steps.md",
+      "sha256": "9eb5bcadc77e008d03434f9f2b124b05df3babf6f4521c202889db25a116ffaa",
+      "bytes": 7170
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/security/get-current-user.md",
+      "sha256": "ab99d67e683f13c075f6d142f13b8fc1ec999fae9cc0f892560b7f0061868929",
+      "bytes": 3470
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/security/index.md",
+      "sha256": "1c84b8878043fda259217214df93a91b046cf65eb2de534a4c017cf3458b7fec",
+      "bytes": 4263
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/security/oauth2-jwt.md",
+      "sha256": "cb6e001f075454798d90822c44586fd8b192c5d491e4f0c158ceef85dbc67c28",
+      "bytes": 9101
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/security/simple-oauth2.md",
+      "sha256": "e97e21c4ff17807877218ea8c999c94234cf8bd2f2b70d4009c7294fa1e96810",
+      "bytes": 8853
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/sql-databases.md",
+      "sha256": "b0b39c7ca3038b0fbde3038898f8df4f74ea85b53258abffbfc22dbd7bae6cc8",
+      "bytes": 15237
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/static-files.md",
+      "sha256": "1bffaf27551b16e16b4ceb78d06893b017558e9e48f882c06daca749e00662c6",
+      "bytes": 1458
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/tutorial/testing.md",
+      "sha256": "27e5ec6160e7df23b612c7535fbeeba098224a7e6db04cc1d2efb207d609fd38",
+      "bytes": 6029
+    },
+    {
+      "source": "fastapi_zh",
+      "repo": "fastapi/fastapi",
+      "ref": "0.115.12",
+      "license": "MIT",
+      "rel_path": "fastapi_zh/virtual-environments.md",
+      "sha256": "3b3204e636f1b80590c3bd3c5ccbf68a4dc23e525498a66cb9bd21f895fb1655",
+      "bytes": 21518
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/01_introduction/1.1_quickstart.md",
+      "sha256": "c64f71e1b79dcb92a50525e539e5d95e0a20923ea466d83f98682818c3248a25",
+      "bytes": 2876
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/01_introduction/1.2_what.md",
+      "sha256": "6ed124a836600409077ff737f2b1c730a261cca29cd9b2e1519be29efff0fda1",
+      "bytes": 5672
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/01_introduction/1.3_why.md",
+      "sha256": "56e0cda164e908f4e6468124dadbfa708da58690b3fa899f369550eb38c323de",
+      "bytes": 7732
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/02_basic_concept/2.1_image.md",
+      "sha256": "2ce95f314d5160d9a50a42546a5dd1bdb25d848a26b5cc5223da8f472b8b3159",
+      "bytes": 7617
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/02_basic_concept/2.2_container.md",
+      "sha256": "166e99010c4ff94dcc19056628fc907003914733e9b0c14e50ba7bef58e31045",
+      "bytes": 7990
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/02_basic_concept/2.3_repository.md",
+      "sha256": "87e8294cec76c66bfd18db5387c0ecad271a05864f9b39e06b4e06e95441311f",
+      "bytes": 10266
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/03_install/3.10_experimental.md",
+      "sha256": "d223dfbdb157f80713bacf86586acc930d266d32ee82033f4951b907487a392d",
+      "bytes": 892
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/03_install/3.1_ubuntu.md",
+      "sha256": "a942807dc388e15085ce04fa838316de9888453b113fbdef2aaab6c6aa549e17",
+      "bytes": 6952
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/03_install/3.2_debian.md",
+      "sha256": "b362b5127bbc63f8d623bc514f3d2f2afddd370aecd6d936d1acbf834a82eff5",
+      "bytes": 6241
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/03_install/3.3_fedora.md",
+      "sha256": "dbc01c18b2319f8f32cc9cc9c9b740bf586a9069e9a7e15b1c9ce74c269d9c25",
+      "bytes": 6061
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/03_install/3.4_centos.md",
+      "sha256": "8df293c8b38380b9e593e7fa180248785ddb0504747463a040ee6fea1fa6c96c",
+      "bytes": 6675
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/03_install/3.5_raspberry-pi.md",
+      "sha256": "2f0253b2e3cad953829a69490be7dbca8e98c1f3853b93a4b17fb313b554251b",
+      "bytes": 8396
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/03_install/3.6_offline.md",
+      "sha256": "a042eb9f2a1ad3e1d0eaa859c4c79892c0dd1e703f58b481b4a860b740c718e5",
+      "bytes": 5047
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/03_install/3.7_mac.md",
+      "sha256": "ea0d9fba7ffaa26ac3f3bd877c9d9f095bd4b946009a84a8861dd0b2954b5af7",
+      "bytes": 4806
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/03_install/3.8_windows.md",
+      "sha256": "3e6389ad89aa5d926cccdce753c5f2df7698f38c19c13ef8448b659a97a6a9ea",
+      "bytes": 3465
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/03_install/3.9_mirror.md",
+      "sha256": "bb9b0965e072d8054bde9e78f31e6907c5a6385abae65a4c6638da80c7c2d767",
+      "bytes": 4951
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/04_image/4.1_pull.md",
+      "sha256": "e184310d83212349d80aa9253783e8d5e4362b57c036a5deefc9c00bbcdcaf9a",
+      "bytes": 6391
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/04_image/4.2_list.md",
+      "sha256": "72f62ed2a167ed031b7356775e182505892ec29fec464aefa88a1fdeef7dcad2",
+      "bytes": 7002
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/04_image/4.3_rm.md",
+      "sha256": "5cc0355735a29493d9a8979d7e582458abf6a7ff734ca4df29934535e033e7ff",
+      "bytes": 6757
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/04_image/4.4_commit.md",
+      "sha256": "fdb162578700d5e3e1a2b6c1817cbc8b9b58dd874c4ad31931c85cea3ce13be6",
+      "bytes": 8780
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/04_image/4.5_build.md",
+      "sha256": "a23d65b3510ae3c50d401e066227c1b509a9aa519a2113465ef9808eb95ae9f2",
+      "bytes": 13830
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/04_image/4.6_other.md",
+      "sha256": "3c9de2ccf8f081cbac7317c91987f71ccda0222f84b5c456fb689d8869b33c02",
+      "bytes": 3876
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/04_image/4.7_internal.md",
+      "sha256": "97da2a0af595947f6597d0ba856bb7d0fa2f95dc5c699ae8a18bb9c1cfb35861",
+      "bytes": 5114
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/05_container/5.1_run.md",
+      "sha256": "f6e056c5f4178a63fd7f252408af709cd3f15fafe525688e59bcb0f493e69804",
+      "bytes": 5419
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/05_container/5.2_daemon.md",
+      "sha256": "9e66bbf64a94ebd81c42fa1679431a863ef44fde8db206579be956bc9f195df2",
+      "bytes": 6322
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/05_container/5.3_stop.md",
+      "sha256": "86a7c64533c2272729213c1cb46505fdcc6df90b913a2facea07ac0fd649a5ec",
+      "bytes": 4517
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/05_container/5.4_attach_exec.md",
+      "sha256": "470d75dac4ea59bcd9c170d6561daad5bf9a2116af3d083f44a66b7982aa2725",
+      "bytes": 6416
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/05_container/5.5_import_export.md",
+      "sha256": "1bd512fe3fc7338d5235970eeb2cf1811e339e8068691408843e6c579b09d589",
+      "bytes": 1762
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/05_container/5.6_rm.md",
+      "sha256": "b33912a1dff6a9e3dd75316e327793b4cbcb0c9e4a3fe5226111469a0d000fee",
+      "bytes": 4539
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/06_repository/6.1_dockerhub.md",
+      "sha256": "905cef919885ec5448b72a136d25e265bdcf83df8b531eb189a85db294cf5863",
+      "bytes": 5658
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/06_repository/6.2_registry.md",
+      "sha256": "3dae5c2f139993670feb48a652f00dfeb0e333d40716801be2a3f411581e2f43",
+      "bytes": 5995
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/06_repository/6.3_registry_auth.md",
+      "sha256": "4b18d45d0ee61c7140311d0e174275f9515d76b99979c669a1c49b118fba48b2",
+      "bytes": 7311
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/06_repository/6.4_nexus3_registry.md",
+      "sha256": "f954883eac8f469223031a8065bcd5e1b6c704176253e792b830a826f6c84526",
+      "bytes": 5532
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.10_workdir.md",
+      "sha256": "7e1fa7bbbd30996caf74644d9ae794ef700ac63515107a3f2a1076f78f7e0c1d",
+      "bytes": 3121
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.11_user.md",
+      "sha256": "88cf3590abdcf13d6deab8191d1b549c1f01970338f2372e215d2a459c8ac1f5",
+      "bytes": 4677
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.12_healthcheck.md",
+      "sha256": "49953bd72011d87de93ae5fc453025c87067f054e53b5dd96ed405ea22fc25f5",
+      "bytes": 4828
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.13_onbuild.md",
+      "sha256": "3659002361eaf960a39900dc0f801ba7183e20b37abc577443cea8e41da0420c",
+      "bytes": 3276
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.14_label.md",
+      "sha256": "4ba1e7c043884b577dcbc88319dd79078416888faa6a3f804eb064a8e133a467",
+      "bytes": 3508
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.15_shell.md",
+      "sha256": "4b865fb449ecbc8ddd9ef77a5b8dffb3a5da87e1b376ea5da1ba88f4373adf97",
+      "bytes": 2834
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.16_references.md",
+      "sha256": "9b28e29f7efe57efc53bcbf1091c602f68bffed0aa1f121daa6812d7e268d3ee",
+      "bytes": 1652
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.17_multistage_builds.md",
+      "sha256": "6bfafaba2314d4eaa4ee9f7697ed911d36212dae0001b1d5914bbe70d3804c1e",
+      "bytes": 5257
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.18_multistage_builds_laravel.md",
+      "sha256": "ae53fd0b682eea4fb92e247d73709b1b339db5dd02e07504694b4b1f283deac9",
+      "bytes": 6525
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.1_run.md",
+      "sha256": "3b93993300d2bde051d3a8a814976f2bc934fcf720fabacaae305b60d1ed88a1",
+      "bytes": 4905
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.2_copy.md",
+      "sha256": "57a5905bc7419b504c7b3f33b1d96b28a5e1f08db9a9340181492cb875e7f223",
+      "bytes": 6545
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.3_add.md",
+      "sha256": "bc52eda7240dc9b98f89024e9951c3712569fe0023612082cf01cd9a8ccd7476",
+      "bytes": 5274
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.4_cmd.md",
+      "sha256": "3ac43386a0e0267f0e892bfd7bc7fc1a3eee556811be56c0fc2011644097e1c2",
+      "bytes": 6173
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.5_entrypoint.md",
+      "sha256": "6f7f7be6c647daac954bdeceb729af5a92b5272f448fad7c3bbf601de8182b56",
+      "bytes": 7747
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.6_env.md",
+      "sha256": "2ac7b24eda5347052efa1232d6d2757fe066d6635af9ce2121cb0f5d79a43a8b",
+      "bytes": 5451
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.7_arg.md",
+      "sha256": "4f6014e6d0684abc014b9223a75436c1d6ccb0cf6897050eaf873f35e68aa8df",
+      "bytes": 4919
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.8_volume.md",
+      "sha256": "232db7ed7500814ff04bf3a929a6eda57ff1519dba82c8f7995b8025c659a602",
+      "bytes": 5007
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/07_dockerfile/7.9_expose.md",
+      "sha256": "0284aafbaaab1b733d6e4661639953debb9ee621a3c6d9f9f43f37d6d303108a",
+      "bytes": 3291
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/08_data/8.1_volume.md",
+      "sha256": "c50c9e6ff5d9ab8a29b10896a400401f5177c4ba904c557e4cb275be93e787ba",
+      "bytes": 8272
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/08_data/8.2_bind-mounts.md",
+      "sha256": "e8f4c593bf4c6b88c5c9e2279941ea68be54f460a852956b717bf41a6ec4ee55",
+      "bytes": 7191
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/08_data/8.3_tmpfs.md",
+      "sha256": "60a7c211eeee74099e546f04316054e65beb9368f23197953abb176f94e9a1c2",
+      "bytes": 1520
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/09_network/9.1_dns.md",
+      "sha256": "e6af350c4182be654f0e69b7fd107958254cac135d81cd247420f14830c22b4b",
+      "bytes": 3286
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/09_network/9.2_network_types.md",
+      "sha256": "74d027d1a98b2d6f604e1726128cfd4b8771665c6a7d3e9926d07bba84a257bd",
+      "bytes": 3638
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/09_network/9.3_custom_network.md",
+      "sha256": "8a99393e0c37858ca961d82afc8a73fff407bab41f39a789e758512898872bdd",
+      "bytes": 3030
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/09_network/9.4_container_linking.md",
+      "sha256": "95404e8636d83866f36f91246164a69e6708d8c539091a7cdb56f1ea7d0f70e4",
+      "bytes": 1540
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/09_network/9.5_port_mapping.md",
+      "sha256": "ebb819a44b9f374374ac1a84615d7b62d78884b12c472f1d534ec9d18f2c0d0c",
+      "bytes": 4335
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/09_network/9.6_network_isolation.md",
+      "sha256": "c42dd70310fdd8faef4c627bb90628977bc92a91d644bafd3335659bc43d787a",
+      "bytes": 2196
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/09_network/9.7_advanced_networking.md",
+      "sha256": "60b43a5648fbb76a3e8666ff3fc1aa298b435afe7ff8f23bf512956c94017225",
+      "bytes": 5065
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/10_buildx/10.1_buildkit.md",
+      "sha256": "63e706bb66204b5d84d009e76e63d6313dba5bb9de670d75e2284e0e08cadc4d",
+      "bytes": 5948
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/10_buildx/10.2_buildx.md",
+      "sha256": "9d3280fe76b84f1000b5fe7997a4ea1054b8636df691db0e684077e775c31b79",
+      "bytes": 2871
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/10_buildx/10.3_multi-arch-images.md",
+      "sha256": "98a22c434c8abef1a7630f808324f0129730f996489ccd8105702c5b1f2724d2",
+      "bytes": 4747
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/11_compose/11.1_introduction.md",
+      "sha256": "d42f0623adaa7da60ae41267adb36598b76b38ed4d58170fd917fe33e82ab51c",
+      "bytes": 3010
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/11_compose/11.2_install.md",
+      "sha256": "6769d7d7f01c5db8758f302773bb79dc538b1cc8bf167cb84df21fd034cf3e9d",
+      "bytes": 1757
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/11_compose/11.3_usage.md",
+      "sha256": "a5f12e1ae8b3d23ed58c37af1dcf45c43e54615288e4854336882ac8bfd361f2",
+      "bytes": 2275
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/11_compose/11.4_commands.md",
+      "sha256": "29adf028fe9d158016f28e7cbf7b5c34a755b860e8fd33ba2802240d38629a7b",
+      "bytes": 10714
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/11_compose/11.5_compose_file.md",
+      "sha256": "7fd33fb1880959ffb0c509622d31aa6781087de3bdd7d78722e32c4b6f15cdd2",
+      "bytes": 15056
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/11_compose/11.6_django.md",
+      "sha256": "4037dbabbd9795b44a41b4121117f00f1e34c731793b9ddeda210696ef702a5f",
+      "bytes": 10806
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/11_compose/11.7_rails.md",
+      "sha256": "a9246c17562716eeef565e522b22dda4b6cbf00bc45e8261c1bd0fd9b2088e8d",
+      "bytes": 7079
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/11_compose/11.8_wordpress.md",
+      "sha256": "8b200b5a68a3558882a6f4523f2e624ebe70b2d36468b278ba3c556d5f3749eb",
+      "bytes": 6627
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/11_compose/11.9_lnmp.md",
+      "sha256": "151d4d87a383945b32c35a6f68492e4c455a3665e59b22ba33d9775d6fc2ae10",
+      "bytes": 1297
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/12_implementation/12.1_arch.md",
+      "sha256": "0a6b6b09a18bbe8cf02499677cd941a7a62d03ccb3ecd64d4ffc975b90842706",
+      "bytes": 4590
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/12_implementation/12.2_namespace.md",
+      "sha256": "fe83553bbd4a1866f6ab5be954dfd44c5b3b58cfc38a9dc6d3d4373f12a5fa0d",
+      "bytes": 8092
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/12_implementation/12.3_cgroups.md",
+      "sha256": "43d76d1da81fc189a598bc0216d3b31e78904d2e44bb58726569b8976aa0157a",
+      "bytes": 6584
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/12_implementation/12.4_ufs.md",
+      "sha256": "48bba7b2781ac63011ea116ee9a3002c5017e47d85efb5a051607722ec071d1b",
+      "bytes": 7524
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/12_implementation/12.5_container_format.md",
+      "sha256": "e96b52f0c7533a0e0a6c5edbcc87d2498c28a9765688ee0f057142cfad9b8580",
+      "bytes": 1603
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/12_implementation/12.6_network.md",
+      "sha256": "cdb7c28c4c027386fcad683984e87bf84964610ebddd3e32fd2b6c90ed916d7e",
+      "bytes": 4610
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/13_kubernetes_concepts/13.1_intro.md",
+      "sha256": "fe05cf9f27099a520c80626102b3953f8c107d9304eef5c91fe865ffdb575aff",
+      "bytes": 3272
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/13_kubernetes_concepts/13.2_concepts.md",
+      "sha256": "2b5cc42a67a5145d4cafd524e050f4cbe2c10e24dc5fd09c97019032370b210a",
+      "bytes": 14217
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/13_kubernetes_concepts/13.3_design.md",
+      "sha256": "92e5bf13f356ea1ca11658979cadb2ece531a17c8249947a60a024318efcb4ae",
+      "bytes": 2878
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/13_kubernetes_concepts/13.4_advanced.md",
+      "sha256": "bf14d9a9d0ec86fcabd1d4cca580c40a925981a5e8dcc557845aaecd796bfbc9",
+      "bytes": 4584
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/13_kubernetes_concepts/13.5_practice.md",
+      "sha256": "41b8a8f99dde12e1b04f04dd47a26d7de8aeb66d15d34dd8d070b8a5ce936222",
+      "bytes": 2840
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/14_kubernetes_setup/14.1_kubeadm.md",
+      "sha256": "ef765cb9ecdc95dae48af9c26777e536841d06c17aa9d47100a7889bc77da8f5",
+      "bytes": 10046
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/14_kubernetes_setup/14.2_kubeadm-docker.md",
+      "sha256": "0ffea92cc9987f161e770a0b874a70b74d2ea9e3de7b41b38033672e6d50eab2",
+      "bytes": 12132
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/14_kubernetes_setup/14.3_docker-desktop.md",
+      "sha256": "1164448d7cb3b30ae290d69f09ba4f4aa1e603a47369a1e0b9ca100fa0693534",
+      "bytes": 1108
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/14_kubernetes_setup/14.4_kind.md",
+      "sha256": "89b5c74937755b3bdfec7a4b5ce357383bba928ce8e8953d1dde5a48c998a559",
+      "bytes": 2266
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/14_kubernetes_setup/14.5_k3s.md",
+      "sha256": "4e944aef502320982417f174e3fd041b9bdf0037bac69f87e46e220ab1fa434a",
+      "bytes": 2342
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/14_kubernetes_setup/14.6_systemd.md",
+      "sha256": "bb56155876481b7438ce316cd1c851a1d40e4fffb9549451d9e6e17a64b39000",
+      "bytes": 1776
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/14_kubernetes_setup/14.7_dashboard.md",
+      "sha256": "a7dffa64e4d1e1d8c9e2e73b2eb7a9120ff864b70ae90ee9fe03ec7e9454f898",
+      "bytes": 2055
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/14_kubernetes_setup/14.8_kubectl.md",
+      "sha256": "c640bba45cd79013cbe9126ef3f57cd4b209632f66e6ae961db1641cd071e4c1",
+      "bytes": 6883
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/15_etcd/15.1_intro.md",
+      "sha256": "67225108d4ed895c457d29f4aa86fe59e26dbf6822f686f22cbf97747c99bac1",
+      "bytes": 2012
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/15_etcd/15.2_install.md",
+      "sha256": "466a37df44a0ff620634506fa3f8040807d6dafc7d00e220a95147352fd1f453",
+      "bytes": 4273
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/15_etcd/15.3_cluster.md",
+      "sha256": "099d673758b405a560bccf29bbf32bfbc6dc480c1d3d3e05cdd14031be80c049",
+      "bytes": 3430
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/15_etcd/15.4_etcdctl.md",
+      "sha256": "83c1982410dfd8466c02917662a150c4232e33fa1a06823268f4386e9d9f59a5",
+      "bytes": 5605
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/16_cloud/16.1_intro.md",
+      "sha256": "91b31cafdd5da3682e066a7a07e825e16a35226fc70081616102680eb5461116",
+      "bytes": 1686
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/16_cloud/16.2_tencentCloud.md",
+      "sha256": "f775eb949fb6745c52db37dbcd6cb2fd8f56561310ddd2ab54baaab7d7a4f9ae",
+      "bytes": 4679
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/16_cloud/16.3_alicloud.md",
+      "sha256": "39ad0fd0b4b86a12686585734b3cfb0f202bd510cbce4be17e173e4764ef7e37",
+      "bytes": 8004
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/16_cloud/16.4_aws.md",
+      "sha256": "27c74e8a0af020e47e2f98c34230cfb273e9cdf77840a9337632b14504195afa",
+      "bytes": 1422
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/16_cloud/16.5_multicloud.md",
+      "sha256": "403eb67d7855b70c98536220fe20d35456e81eab3838f64b0dfaa6f2ae39c120",
+      "bytes": 2252
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/17_ecosystem/17.1_coreos_intro.md",
+      "sha256": "9390159ecfe8098708eb5fc31eedc4470a0230c40f21798fee8ccf6ac8204c6b",
+      "bytes": 2433
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/17_ecosystem/17.2_coreos_install.md",
+      "sha256": "82765f296bc5c4333d97627004296988d6aec793b97892f669862fd24e20583d",
+      "bytes": 1116
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/17_ecosystem/17.3_podman.md",
+      "sha256": "5a0d28d92863abf5ee3a0af96a42a4ee4ea7aa5f3628bbdcd1f132aa94266d1a",
+      "bytes": 2761
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/17_ecosystem/17.4_buildah.md",
+      "sha256": "bf93b4fb50e0b4cdd68256ead668eb8e83bbb49aeb87637e7c4f12082490ab47",
+      "bytes": 3859
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/17_ecosystem/17.5_skopeo.md",
+      "sha256": "04bdde7d93a03530833e42e0ed6871ce946d5f7cfc1af93847e595d743c11284",
+      "bytes": 3942
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/17_ecosystem/17.6_containerd.md",
+      "sha256": "d029ae58edcd16eac188445812c3d7f773d381d0a984da5aa3028b25fb2bad50",
+      "bytes": 5416
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/17_ecosystem/17.7_secure_runtime.md",
+      "sha256": "94f0239779f7b93c85f8254aca58338da53aa28b4b0ebba274c31a59c34e3677",
+      "bytes": 5438
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/17_ecosystem/17.8_wasm.md",
+      "sha256": "8579a08db2d70043ea1d43f074506a37f1da2ba29611ffa64880efd167905a11",
+      "bytes": 5007
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/18_security/18.1_kernel_ns.md",
+      "sha256": "dc79c23c894c024314a8816ce32a0b7ea2a28c727bf3c22fb13b5443a27352e7",
+      "bytes": 5476
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/18_security/18.2_control_group.md",
+      "sha256": "4486ba32af5e746e7f76e624667ec8c35fea7c445a391c44b336aa640cea8684",
+      "bytes": 4106
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/18_security/18.3_daemon_sec.md",
+      "sha256": "ddef5ad772df7763ec59fa3b7c3cd802a5d865868c9a6284181fe206ad9587f1",
+      "bytes": 6455
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/18_security/18.4_kernel_capability.md",
+      "sha256": "abc64bde672e1b3c598a746ae64df76e015d3b620e9734f50caf4f4ca3e948f9",
+      "bytes": 3996
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/18_security/18.5_other_feature.md",
+      "sha256": "98aeecf63e6ad7f20387e83a69257b2a4fdb541a27bc39ccb930b4eb3ed63dfb",
+      "bytes": 6306
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/18_security/18.6_image_security.md",
+      "sha256": "289ceb78d818c4d75dfb69e25ef99744fe4ae7343a5b3aa31ada0edb37eda24c",
+      "bytes": 18359
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/19_observability/19.1_prometheus.md",
+      "sha256": "9a0076cfe86079b0602f04d64484605347c10b4937f0f8b4da430b9dbc90c571",
+      "bytes": 9904
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/19_observability/19.2_elk.md",
+      "sha256": "0850ba3349ec3b06ae0a068b9542f550ec8527c6a347760438e7a1581bbe0ff9",
+      "bytes": 7915
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/19_observability/19.3_performance_optimization.md",
+      "sha256": "51a97c673e8c399689fb95796c98774d0cb2a2d7661b3090692ee63ea12f0c19",
+      "bytes": 17673
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/20_cases_os/20.1_busybox.md",
+      "sha256": "48a61e50e6479e99cf6d727ab0a429905cb8d8062c30e09bf2b1cf372472bb17",
+      "bytes": 5595
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/20_cases_os/20.2_alpine.md",
+      "sha256": "b4fcd0eecf2d767a9ee4a4fd0496b10990db2ea4b916c780ab7fac3c1f97dce0",
+      "bytes": 3728
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/20_cases_os/20.3_debian.md",
+      "sha256": "533ba31d95c7daa1e6433ccdcfc16a61e5f6c8889e9a79540e4ba87c6a0aa118",
+      "bytes": 7266
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/20_cases_os/20.4_centos.md",
+      "sha256": "707f4283f1ea0527bfd412e4e05597cb63b041a8649ee8555765eb2b68625d71",
+      "bytes": 3099
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/21_case_devops/21.1_devops_workflow.md",
+      "sha256": "2cc2f8cb5540b77597a1f0746eb4c00eab070f54dc66729715983679578e8c05",
+      "bytes": 3017
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/21_case_devops/21.2_github_actions.md",
+      "sha256": "fffa57e8f3eb391d355fb90313487e629ab9cdfa1b084f81093d7dc4e22d9e42",
+      "bytes": 5293
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/21_case_devops/21.3_drone.md",
+      "sha256": "5f550399ca13fb70eb017379f567c139affa531494c537b46d13197801813e55",
+      "bytes": 2342
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/21_case_devops/21.4_drone_demo.md",
+      "sha256": "b84abb0dd2eff004a1584e2f98621148b10d9e23201cc137e97ac394f47b4495",
+      "bytes": 662
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/21_case_devops/21.5_ide.md",
+      "sha256": "9de251a8990a2668d3afead0115b8e898dfe41ac9ceab2d765e8facf101aa70a",
+      "bytes": 2015
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/21_case_devops/21.6_vsCode.md",
+      "sha256": "94adfc2041f6c7bb6a7d27f27efe78262373b620dbcce092237a94bd15222e59",
+      "bytes": 1560
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/21_case_devops/21.7_practical_examples.md",
+      "sha256": "ab0d73deb7fdfba961221ca6befc988d959055b2a1796f20a2e8c9c0381d8abc",
+      "bytes": 19565
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/best_practices.md",
+      "sha256": "bacce9f7da974b2664deb8ffc378af3b744551944cc2078f3972c6fb9613322d",
+      "bytes": 16210
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/command/docker.md",
+      "sha256": "ad6dabb2364753721bef1788ea3ace9fbc18587e805ac16939ed03bcd8dfd10c",
+      "bytes": 5550
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/command/dockerd.md",
+      "sha256": "15a47a45f9b9286db3cac9538ceeddafe5953f90636a1be55ded79fb35249442",
+      "bytes": 1883
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/debug.md",
+      "sha256": "6e253641ca911b726a2c304e0391aada17459630e9bcfc5a1c2c0b68ea0f9e43",
+      "bytes": 2512
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/faq/errors.md",
+      "sha256": "e14e09ba940f22cdb6f85dc81caeee814287c327111311651aa7810f767e0584",
+      "bytes": 1838
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/glossary.md",
+      "sha256": "5c7485bc2c3c31ddbe1d2a92d6e2a75ebd6d18eae4f8373fdc6312d5aa2283f9",
+      "bytes": 4934
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/learning_roadmap.md",
+      "sha256": "7f88dec94eab87d09d590aded8cc1d983bf2dd0ca7522ecf4528693d34d003a8",
+      "bytes": 22936
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/repo/centos.md",
+      "sha256": "5f2a46682a4dd77b0e4d6e75091509104d016cbb1d2b09462db2c00fd784a35f",
+      "bytes": 1505
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/repo/minio.md",
+      "sha256": "27f02d8f933cd54b7860dfed41d578c933f586ab1801db95f27377dd626510cf",
+      "bytes": 2010
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/repo/mongodb.md",
+      "sha256": "2089d4e547ff2f3d7ae2f144698bc7d69ad35c855a717ef64a8cc347f3b30d68",
+      "bytes": 991
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/repo/mysql.md",
+      "sha256": "ee6cb0286833ecfc4b322e4193878b11738526febd29479274f4ded9384984ba",
+      "bytes": 1103
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/repo/nginx.md",
+      "sha256": "f2623c1676fb24ee33c230a1df0d3d74dc1b230043f5e2d02a769b26c14d2642",
+      "bytes": 1370
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/repo/nodejs.md",
+      "sha256": "f976e58c1c83645c1e6159dd86d3c6bd5bc91789cb747d3fa2ad2970e76129a7",
+      "bytes": 935
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/repo/php.md",
+      "sha256": "35030d46044f4959158a74a5c728ac4b656a89bf6be124cf6f81664b718fc7bc",
+      "bytes": 685
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/repo/redis.md",
+      "sha256": "d50bc04ed886e04a148ae6060d1cdae6fcf3c89ee91a6a080b3507986b2425ab",
+      "bytes": 1365
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/repo/ubuntu.md",
+      "sha256": "3dca8e52f979432eab9a0c76604d9a8cedf1c34394ae7b7c38b97f797edff8d4",
+      "bytes": 584
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/repo/wordpress.md",
+      "sha256": "13e47c2c99f4e8f235a35568f85b3eed6d9dbb5fb671a034e237fd8ab2e44d29",
+      "bytes": 1172
+    },
+    {
+      "source": "docker_practice",
+      "repo": "yeasy/docker_practice",
+      "ref": "c462da83f8b8da2f63fe349c5950f1e039ce2a53",
+      "license": "CC-BY-NC-SA-4.0 / Apache-2.0",
+      "rel_path": "docker_practice/appendix/resources.md",
+      "sha256": "488f4cfcb044a0b5ac4ce3003b24ad2670165b30de08f6bf02213b4af38fc2e7",
+      "bytes": 1564
+    }
+  ]
+}

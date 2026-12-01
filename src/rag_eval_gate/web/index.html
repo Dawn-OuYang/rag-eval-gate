@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rag-eval-gate 控制台</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <button type="button" id="skip-link" class="skip-link"></button>
+  <header class="topbar">
+    <h1 class="brand"><span class="brand-name">rag-eval-gate</span> <span id="brand-sub" class="brand-sub"></span></h1>
+    <nav id="tabs" class="tabs">
+      <a id="nav-ask" href="#/ask"></a>
+      <a id="nav-docs" href="#/docs"></a>
+      <a id="nav-eval" href="#/eval"></a>
+    </nav>
+    <div class="status-area">
+      <div id="kb-switch" class="kb-switch" role="group">
+        <button type="button" id="kb-benchmark" aria-pressed="true"></button>
+        <button type="button" id="kb-playground" aria-pressed="false"></button>
+      </div>
+      <button type="button" id="index-badge" class="pill tone-muted" disabled></button>
+      <div id="mode-wrap" class="mode-wrap">
+        <button type="button" id="mode-badge" class="pill tone-muted" aria-describedby="mode-pop" aria-expanded="false"></button>
+        <div id="mode-pop" class="popover" role="tooltip" hidden></div>
+      </div>
+    </div>
+  </header>
+  <div id="conn-banner" class="conn-banner" role="alert" hidden></div>
+  <main id="main" class="main" tabindex="-1"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <!-- 仅用于取得 SVG 命名空间，charts.js 画图时通过 dom.js 读取它的 namespaceURI -->
+  <svg id="svg-ns-probe" class="ns-probe" width="0" height="0" aria-hidden="true" focusable="false"></svg>
+  <noscript><p class="noscript">需要启用 JavaScript 才能使用控制台。</p></noscript>
+</body>
+</html>

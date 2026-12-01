@@ -1,0 +1,15 @@
+sources:
+  - name: fastapi_zh
+    repo: fastapi/fastapi
+    ref: "0.115.12"
+    url: "https://codeload.github.com/fastapi/fastapi/zip/refs/tags/0.115.12"
+    subdir: "docs/zh/docs"
+    license: "MIT"
+    min_chars: 150
+  - name: docker_practice
+    repo: yeasy/docker_practice
+    ref: "c462da83f8b8da2f63fe349c5950f1e039ce2a53"
+    url: "https://codeload.github.com/yeasy/docker_practice/zip/c462da83f8b8da2f63fe349c5950f1e039ce2a53"
+    subdir: ""
+    license: "CC-BY-NC-SA-4.0 / Apache-2.0"
+    min_chars: 150

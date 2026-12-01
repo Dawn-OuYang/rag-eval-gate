@@ -1,0 +1,17 @@
+policy_version: 2
+dataset_path: data/eval/bench_200.json
+dataset_sha256: b37d5ed0bdafa6a8ac5550d8b5d1aad8f32a7031a5decbaa2959c91fe11a6eb1
+require_clean_git: false
+min_corpus_chunks: 1500
+absolute:
+  recall_at_5_min: 0.75
+  mrr_at_5_min: 0.60
+  refusal_accuracy_min: 0.80
+  error_rate_max: 0.0
+relative:
+  baseline_path: data/baselines/hybrid_rerank.json
+  max_regression_rate: 0.02
+  metrics:
+    - recall_at_5
+    - mrr_at_5
+    - refusal_accuracy

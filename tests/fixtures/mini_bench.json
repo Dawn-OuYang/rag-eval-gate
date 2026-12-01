@@ -1,0 +1,158 @@
+{
+  "version": "bench-v2",
+  "items": [
+    {
+      "qid": "M001",
+      "category": "exact_term",
+      "question": "FastAPI 使用哪个关键词声明依赖注入并且禁用请求缓存？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "877fa3eb43b8ff63",
+          "anchor": "Depends(func, use_cache=False)"
+        }
+      ],
+      "note": "fastapi_deps"
+    },
+    {
+      "qid": "M002",
+      "category": "exact_term",
+      "question": "Docker 默认网桥与仅保留本地回环的参数分别是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "296e9da63bd96b24",
+          "anchor": "自动创建默认网桥"
+        }
+      ],
+      "note": "docker_net"
+    },
+    {
+      "qid": "M003",
+      "category": "exact_term",
+      "question": "SQLite 开启预写式日志与等待锁的 PRAGMA 参数怎么写？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "7a92c8ec144a59ad",
+          "anchor": "PRAGMA journal_mode=WAL"
+        }
+      ],
+      "note": "sqlite_concurrency"
+    },
+    {
+      "qid": "M004",
+      "category": "paraphrase",
+      "question": "如何保证接口哪怕报异常也能稳妥关闭数据库连接？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "877fa3eb43b8ff63",
+          "anchor": "响应发送完毕后自动运行"
+        }
+      ],
+      "note": "fastapi_deps yield"
+    },
+    {
+      "qid": "M005",
+      "category": "paraphrase",
+      "question": "同一网桥下容器不想记宿主机地址直接按名字互访怎么办？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "296e9da63bd96b24",
+          "anchor": "内置 DNS 按容器名称直接相互解析通信"
+        }
+      ],
+      "note": "docker_net dns"
+    },
+    {
+      "qid": "M006",
+      "category": "paraphrase",
+      "question": "为什么异步接口里直接查本地库容易卡死健康检查？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "7a92c8ec144a59ad",
+          "anchor": "阻塞整个事件循环导致健康检查超时"
+        }
+      ],
+      "note": "sqlite_concurrency async"
+    },
+    {
+      "qid": "M007",
+      "category": "multi_point",
+      "question": "FastAPI 依赖系统在单次请求复用和资源回收上分别如何处理？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "877fa3eb43b8ff63",
+          "anchor": "只执行一次该函数"
+        },
+        {
+          "doc_id": "877fa3eb43b8ff63",
+          "anchor": "之后的代码会在响应发送完毕后自动运行"
+        }
+      ],
+      "note": "fastapi_deps multi"
+    },
+    {
+      "qid": "M008",
+      "category": "multi_point",
+      "question": "Docker 单机直享宿主网络与跨机容器路由分别靠什么实现？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "296e9da63bd96b24",
+          "anchor": "直接共享宿主机的网络协议栈与端口空间"
+        },
+        {
+          "doc_id": "296e9da63bd96b24",
+          "anchor": "Overlay 网络驱动或基于 BGP/VXLAN"
+        }
+      ],
+      "note": "docker_net multi"
+    },
+    {
+      "qid": "M009",
+      "category": "multi_point",
+      "question": "SQLite WAL 模式原理和服务端防锁异常策略分别是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "7a92c8ec144a59ad",
+          "anchor": "追加写入预写式日志"
+        },
+        {
+          "doc_id": "7a92c8ec144a59ad",
+          "anchor": "内存保留只读索引快照、写操作加互斥锁"
+        }
+      ],
+      "note": "sqlite_concurrency multi"
+    },
+    {
+      "qid": "M010",
+      "category": "refusal",
+      "question": "Kubernetes Pod 发生 CrashLoopBackOff 时节点驱逐阈值怎么计算？",
+      "answerable": false,
+      "gold": [],
+      "note": "out of domain"
+    },
+    {
+      "qid": "M011",
+      "category": "refusal",
+      "question": "股票期权做市商的 Delta 中性对冲手续费返还标准是多少？",
+      "answerable": false,
+      "gold": [],
+      "note": "out of domain"
+    },
+    {
+      "qid": "M012",
+      "category": "refusal",
+      "question": "2027 年个人所得税专项附加扣除额度最新调整方案全文？",
+      "answerable": false,
+      "gold": [],
+      "note": "out of domain"
+    }
+  ]
+}

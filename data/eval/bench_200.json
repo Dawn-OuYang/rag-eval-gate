@@ -1,0 +1,2665 @@
+{
+  "version": "bench-v2",
+  "items": [
+    {
+      "qid": "Q001",
+      "category": "exact_term",
+      "question": "Docker 最初是哪家公司何时以什么开源协议发布的项目？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "cad04a6f38ac0d94",
+          "anchor": "以 Apache 2.0 授权协议开源"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/01_introduction/1.2_what.md"
+    },
+    {
+      "qid": "Q002",
+      "category": "exact_term",
+      "question": "镜像名称标准格式里 Registry 地址、用户名、仓库名和标签分别怎么排列？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "2a700edceb4e8def",
+          "anchor": "Registry 地址"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/04_image/4.1_pull.md"
+    },
+    {
+      "qid": "Q003",
+      "category": "exact_term",
+      "question": "使用 docker images 的 --filter 参数按虚悬镜像和标签过滤的语法是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "06dd9f555ca442a1",
+          "anchor": "dangling=true"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/04_image/4.2_list.md"
+    },
+    {
+      "qid": "Q004",
+      "category": "exact_term",
+      "question": "docker rmi 删除还有其他标签指向的本地镜像时实际会执行什么步骤？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "47641601e2e82744",
+          "anchor": "Untag：移除 redis:alpine 标签"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/04_image/4.3_rm.md"
+    },
+    {
+      "qid": "Q005",
+      "category": "exact_term",
+      "question": "Dockerfile 中的 RUN 指令支持哪两种写法格式？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "d1d8a647d205d9d5",
+          "anchor": "exec* 格式：`RUN [\"可执行文件\""
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/04_image/4.5_build.md"
+    },
+    {
+      "qid": "Q006",
+      "category": "exact_term",
+      "question": "使用 docker import 从压缩包导入 rootfs 时会展开到镜像的哪个目录？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "7a7ce40e04f78de6",
+          "anchor": "压缩包将会在镜像 `/` 目录展开"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/04_image/4.6_other.md"
+    },
+    {
+      "qid": "Q007",
+      "category": "exact_term",
+      "question": "Docker Engine 29.0 及之后全新安装的默认镜像后端是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "bde8a16df626bcf7",
+          "anchor": "默认镜像后端已经变为 containerd image store"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/04_image/4.7_internal.md"
+    },
+    {
+      "qid": "Q008",
+      "category": "exact_term",
+      "question": "启动容器时不带交互终端直接运行 ubuntu 默认 bash 为什么会立刻退出？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "9c6fe1889e69e810",
+          "anchor": "没有交互式终端（没有 `-it` 参数"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/05_container/5.2_daemon.md"
+    },
+    {
+      "qid": "Q009",
+      "category": "exact_term",
+      "question": "面对没有 shell 的 distroless 极简镜像，docker exec 报什么错？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "4d85e4f0322d68ff",
+          "anchor": "OCI runtime exec failed"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/05_container/5.4_attach_exec.md"
+    },
+    {
+      "qid": "Q010",
+      "category": "exact_term",
+      "question": "Docker Hub 对未登录匿名用户与已登录免费账户每 6 小时的拉取次数限制分别是多少？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ece6414e979216e1",
+          "anchor": "每 6 小时 100 次请求"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/06_repository/6.1_dockerhub.md"
+    },
+    {
+      "qid": "Q011",
+      "category": "exact_term",
+      "question": "docker-registry 测试容器如果不配置 TLS 认证应该绑定到哪个宿主机地址？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "6421b40ba80cba82",
+          "anchor": "因此这里刻意绑定到"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/06_repository/6.2_registry.md"
+    },
+    {
+      "qid": "Q012",
+      "category": "exact_term",
+      "question": "配置防火墙限制 Docker 容器流量时官方建议把自定义规则加到哪条链？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "f8e317eefa117853",
+          "anchor": "优先把自定义规则写入 `DOCKER-USER` 链"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/03_install/3.4_centos.md"
+    },
+    {
+      "qid": "Q013",
+      "category": "exact_term",
+      "question": "Docker Desktop 在 macOS 上有哪两个常用的轻量替代容器运行时？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "e3801609e67f605a",
+          "anchor": "切换到 OrbStack 或"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/03_install/3.7_mac.md"
+    },
+    {
+      "qid": "Q014",
+      "category": "exact_term",
+      "question": "Docker Desktop for Windows 的两种运行后端及官方推荐默认选项是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "caeeb10535a03068",
+          "anchor": "WSL 2（Windows Subsystem for Linux 2）"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/03_install/3.8_windows.md"
+    },
+    {
+      "qid": "Q015",
+      "category": "exact_term",
+      "question": "Ubuntu 主机查看 docker.service 是否配置过 --registry-mirror 的命令是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "283ff011fb96f2ae",
+          "anchor": "systemctl cat docker | grep"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/03_install/3.9_mirror.md"
+    },
+    {
+      "qid": "Q016",
+      "category": "exact_term",
+      "question": "在 Nexus 3 中新建托管 Docker 仓库时 Deployment policy 必须选什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "95c38c4da9741e61",
+          "anchor": "请选择 **Allow redeploy**"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/06_repository/6.4_nexus3_registry.md"
+    },
+    {
+      "qid": "Q017",
+      "category": "exact_term",
+      "question": "Kubernetes 集群会执行 Dockerfile 中定义的 HEALTHCHECK 指令吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "337b4b114d4bae9d",
+          "anchor": "忽略** Dockerfile 中的 HEALTHCHECK"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.12_healthcheck.md"
+    },
+    {
+      "qid": "Q018",
+      "category": "exact_term",
+      "question": "Dockerfile 的 ONBUILD 指令后面的命令什么时候才会执行？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "4199a158851278b4",
+          "anchor": "在当前镜像构建时不会执行"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.13_onbuild.md"
+    },
+    {
+      "qid": "Q019",
+      "category": "exact_term",
+      "question": "Dockerfile 中第一条指令必须是 FROM 吗，有哪些指令允许出现在它前面？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "7743aef52c06da81",
+          "anchor": "只有全局 `ARG`、注释和 parser 指令可以在它之前"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.16_references.md"
+    },
+    {
+      "qid": "Q020",
+      "category": "exact_term",
+      "question": "多阶段构建里使用 COPY --from=builder 比位置索引 --from=0 有什么优势？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "735e35355a7f4965",
+          "anchor": "命名引用比 `--from=0` 这种位置索引更易读"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.17_multistage_builds.md"
+    },
+    {
+      "qid": "Q021",
+      "category": "exact_term",
+      "question": "BuildKit 的 RUN heredoc 语法相比传统反斜杠连接有哪些好处？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "64ef4bef8563a903",
+          "anchor": "可读性更强，不需要在每行末尾添加"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.1_run.md"
+    },
+    {
+      "qid": "Q022",
+      "category": "exact_term",
+      "question": "Dockerfile 使用 ADD 指令下载公开远程文件时官方建议配合什么参数做校验？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "7b894af9bfc45a3a",
+          "anchor": "ADD --checksum=sha256:"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.3_add.md"
+    },
+    {
+      "qid": "Q023",
+      "category": "exact_term",
+      "question": "Dockerfile 中第一条 FROM 之前能引用 ENV 定义的变量吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "3fc1eeadd28b336a",
+          "anchor": "只能引用在第一条 `FROM` 之前用 `ARG` 声明的变量"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.6_env.md"
+    },
+    {
+      "qid": "Q024",
+      "category": "exact_term",
+      "question": "在 Docker BuildKit 里使用 RUN --mount=type=secret 的主要目的是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "894467da258eb19b",
+          "anchor": "只在单条 `RUN` 指令期间暴露凭据"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.7_arg.md"
+    },
+    {
+      "qid": "Q025",
+      "category": "exact_term",
+      "question": "Dockerfile 的 VOLUME 指令与运行时 docker run -v 在定义时机和灵活性上如何区分？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "25f88a2aeae06e20",
+          "anchor": "| **定义时机** | 镜像构建时"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.8_volume.md"
+    },
+    {
+      "qid": "Q026",
+      "category": "exact_term",
+      "question": "Docker 嵌入式内建 DNS 服务器只能在什么网络模式下通过容器名通信？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "5b469e39a99dba0b",
+          "anchor": "它只能在 **自定义网络** 中使用"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/09_network/9.1_dns.md"
+    },
+    {
+      "qid": "Q027",
+      "category": "exact_term",
+      "question": "容器端口随机映射使用哪个大写的 docker run 参数？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "f41122a76cf9a7da",
+          "anchor": "使用 `-P`（大写）参数"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/09_network/9.5_port_mapping.md"
+    },
+    {
+      "qid": "Q028",
+      "category": "exact_term",
+      "question": "Docker BuildKit 的 RUN --mount=type=cache 中 sharing 属性哪三个模式各什么含义？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "b65640afd49829da",
+          "anchor": "表示多个步骤可以同时读写"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/10_buildx/10.1_buildkit.md"
+    },
+    {
+      "qid": "Q029",
+      "category": "exact_term",
+      "question": "docker buildx 构建多架构镜像时 TARGETPLATFORM 和 TARGETARCH 参数分别代表什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0150ce9603fefbf2",
+          "anchor": "构建镜像的目标平台"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/10_buildx/10.3_multi-arch-images.md"
+    },
+    {
+      "qid": "Q030",
+      "category": "exact_term",
+      "question": "docker compose up --no-deps -d 服务名 参数有什么具体作用？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "6e4f729ce19d397d",
+          "anchor": "并不会影响到其所依赖的服务"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/11_compose/11.4_commands.md"
+    },
+    {
+      "qid": "Q031",
+      "category": "exact_term",
+      "question": "Compose 配置文件里映射低于 60 的端口为什么必须加引号？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ae1752d640786e57",
+          "anchor": "自动解析 `xx:yy` 这种数字格式为 60 进制"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/11_compose/11.5_compose_file.md"
+    },
+    {
+      "qid": "Q032",
+      "category": "exact_term",
+      "question": "Docker 容器退出码 Exit Code 137 和 127 分别代表什么错误？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "930a60d2654e96b4",
+          "anchor": "OOM (Out Of Memory)"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/appendix/debug.md"
+    },
+    {
+      "qid": "Q033",
+      "category": "exact_term",
+      "question": "Podman 与 Docker 在守护进程和默认运行权限上最核心的差异是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "4ce34fbb973f112c",
+          "anchor": "无守护进程 (Daemonless)"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/17_ecosystem/17.3_podman.md"
+    },
+    {
+      "qid": "Q034",
+      "category": "exact_term",
+      "question": "containerd 生态的 ctr、crictl 与 nerdctl 这三个 CLI 工具各自定位是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "372c5131d433ee7d",
+          "anchor": "用于排查 Kubernetes 节点上的容器和沙箱"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/17_ecosystem/17.6_containerd.md"
+    },
+    {
+      "qid": "Q035",
+      "category": "exact_term",
+      "question": "Kubernetes 从 v1.35 起在 cgroup 与 kube-proxy IPVS 模式上有什么版本弃用变化？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "4c6ee088aabed9fb",
+          "anchor": "自 v1.35 起弃用 cgroup v1"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/14_kubernetes_setup/14.1_kubeadm.md"
+    },
+    {
+      "qid": "Q036",
+      "category": "exact_term",
+      "question": "FastAPI 中如何使用 responses 参数为单个路径操作声明额外的 404 模型文档？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "287a09d5eb9b0a7c",
+          "anchor": "您可以向路径操作装饰器传递参数 `responses`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/additional-responses.md"
+    },
+    {
+      "qid": "Q037",
+      "category": "exact_term",
+      "question": "直接返回 JSONResponse 修改状态码时，FastAPI 会自动收录进 OpenAPI 文档吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "517fd43e539b49ff",
+          "anchor": "它们不会包含在 OpenAPI 方案"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/additional-status-codes.md"
+    },
+    {
+      "qid": "Q038",
+      "category": "exact_term",
+      "question": "FastAPI 里类实例作为 Depends 依赖项时需要在类中定义哪个魔术方法？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "62f148f023d0fcdf",
+          "anchor": "需要声明 `__call__` 方法"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/advanced-dependencies.md"
+    },
+    {
+      "qid": "Q039",
+      "category": "exact_term",
+      "question": "为什么在 async def 异步测试函数里不能继续使用 FastAPI TestClient？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0cb81a4d71409c71",
+          "anchor": "由于测试以异步方式运行，我们无法在测试函数中继续使用 `TestClient`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/async-tests.md"
+    },
+    {
+      "qid": "Q040",
+      "category": "exact_term",
+      "question": "FastAPI 的 FileResponse 支持哪四个常用构造参数并会自动生成什么响应头？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "c33a1fd1d4da6341",
+          "anchor": "文件响应将包含适当的 `Content-Length`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/custom-response.md"
+    },
+    {
+      "qid": "Q041",
+      "category": "exact_term",
+      "question": "FastAPI 是如何把标准库 dataclasses 转换并用于参数校验和 JSON 序列化的？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "416e3cf6022c3e03",
+          "anchor": "使用 Pydantic 把标准数据类转换为 Pydantic 数据类"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/dataclasses.md"
+    },
+    {
+      "qid": "Q042",
+      "category": "exact_term",
+      "question": "FastAPI 应用中使用 lifespan 参数管理应用启动前与关闭后逻辑怎么声明？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "d7b3d52a16ee5172",
+          "anchor": "应用的`lifespan`参数和一个上下文管理器"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/events.md"
+    },
+    {
+      "qid": "Q043",
+      "category": "exact_term",
+      "question": "在 FastAPI 路径操作函数 docstring 中加入转义符 \\f 有什么特殊作用？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "549a0578e50ef455",
+          "anchor": "在那一位置截断用于 OpenAPI 的输出"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/path-operation-advanced-configuration.md"
+    },
+    {
+      "qid": "Q044",
+      "category": "exact_term",
+      "question": "不直接返回 Response 时，如何在路径操作里声明参数动态设置 Cookie 和响应头？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0b4a5dad486497d9",
+          "anchor": "声明一个`Response`类型的参数"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/response-change-status-code.md"
+    },
+    {
+      "qid": "Q045",
+      "category": "exact_term",
+      "question": "使用 Pydantic BaseSettings 读取 .env 文件时为什么建议搭配 lru_cache？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0078ffe06a61ec4e",
+          "anchor": "而不是为每个请求都读取它"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/settings.md"
+    },
+    {
+      "qid": "Q046",
+      "category": "exact_term",
+      "question": "FastAPI 挂载子应用时借助 ASGI 的哪个机制处理文档和路由前缀？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "1d5d4b867e33ab60",
+          "anchor": "使用 ASGI 规范中的 `root_path` 机制"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/sub-applications.md"
+    },
+    {
+      "qid": "Q047",
+      "category": "exact_term",
+      "question": "FastAPI 中使用 Jinja2Templates 渲染 HTML 模板时必须在路径操作声明什么参数？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "8df09ed879149d33",
+          "anchor": "中声明 `Request` 参数"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/templates.md"
+    },
+    {
+      "qid": "Q048",
+      "category": "exact_term",
+      "question": "如何在 FastAPI 路径操作函数里直接读取底层 Starlette 的 Request 对象获取客户端 IP？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "8b27810f4444e948",
+          "anchor": "参数类型声明为 `Request`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/using-request-directly.md"
+    },
+    {
+      "qid": "Q049",
+      "category": "exact_term",
+      "question": "FastAPI WebSocket 连接断开时 receive_text() 会抛出什么异常？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "100130d42da3984f",
+          "anchor": "将引发 `WebSocketDisconnect` 异常"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/websockets.md"
+    },
+    {
+      "qid": "Q050",
+      "category": "exact_term",
+      "question": "Gunicorn 为什么不能直接运行 FastAPI 应用，如何配合 Uvicorn 使用？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ea842128498382af",
+          "anchor": "使用**WSGI标准**的应用服务器"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/deployment/server-workers.md"
+    },
+    {
+      "qid": "Q051",
+      "category": "exact_term",
+      "question": "FastAPI CLI 工具的 fastapi run 和 fastapi dev 两条命令默认监听地址与重载有何不同？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "382e452fd6b0a711",
+          "anchor": "它会启用**自动重载**"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/fastapi-cli.md"
+    },
+    {
+      "qid": "Q052",
+      "category": "exact_term",
+      "question": "FastAPI 路由路径与 APIRouter 之间组合较大应用时怎么批量添加前缀与标签？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "befc93e795253b82",
+          "anchor": "可以通过将这些参数传递给 `app.include_router()` 来完成所有的声明"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/bigger-applications.md"
+    },
+    {
+      "qid": "Q053",
+      "category": "exact_term",
+      "question": "FastAPI 中 Query、Path、Body 与 Pydantic Field 在内部类继承上是什么关系？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "6e1dcf2d20a30184",
+          "anchor": "都是 `Params` 的子类"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/body-fields.md"
+    },
+    {
+      "qid": "Q054",
+      "category": "exact_term",
+      "question": "在 FastAPI 中使用 Body 声明了多个 Pydantic 请求体参数时怎么同时接收路径与查询参数？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "3a4c4398dfb767b9",
+          "anchor": "同时声明**请求体**、**路径参数**和**查询参数**"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/body.md"
+    },
+    {
+      "qid": "Q055",
+      "category": "exact_term",
+      "question": "FastAPI 里如何使用 dict 接收键类型和值类型固定但键名未知的 JSON 请求体？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ee40912131cedfc0",
+          "anchor": "将请求体声明为使用某类型的键和其他类型值的 `dict`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/body-nested-models.md"
+    },
+    {
+      "qid": "Q056",
+      "category": "exact_term",
+      "question": "FastAPI 从哪个版本开始支持用 Pydantic 模型集中声明 Query 和 Cookie 参数？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "b339ff1f6111cb78",
+          "anchor": "自 FastAPI 版本 `0.115.0` 起支持此功能"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/cookie-param-models.md"
+    },
+    {
+      "qid": "Q057",
+      "category": "exact_term",
+      "question": "FastAPI 声明 CORSMiddleware 中间件时需要配置哪些关键参数？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "060096337879f81f",
+          "anchor": "一个允许跨域请求的源列表"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/cors.md"
+    },
+    {
+      "qid": "Q058",
+      "category": "exact_term",
+      "question": "在 FastAPI 中把一个类直接传给 Depends() 时有什么简写形式？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "d1c9e9f50f46f1be",
+          "anchor": "提供了一个快捷方式"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/dependencies/classes-as-dependencies.md"
+    },
+    {
+      "qid": "Q059",
+      "category": "exact_term",
+      "question": "如果在路径操作装饰器传入 dependencies 列表参数，依赖项的返回值会被传给函数吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "c618813ee121fb6c",
+          "anchor": "它们的值也不会传递给*路径操作函数*"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/dependencies/dependencies-in-path-operation-decorators.md"
+    },
+    {
+      "qid": "Q060",
+      "category": "exact_term",
+      "question": "FastAPI 如何在所有路径操作上统一应用同一个全局依赖项？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "d3f064fab7bdbee0",
+          "anchor": "把依赖项添加至整个 `FastAPI` 应用"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/dependencies/global-dependencies.md"
+    },
+    {
+      "qid": "Q061",
+      "category": "exact_term",
+      "question": "FastAPI 在序列化 UUID 和 datetime.timedelta 字段时分别会转化为什么 JSON 类型？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "3f563e6a64e18f73",
+          "anchor": "表示为 `float` 代表总秒数"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/extra-data-types.md"
+    },
+    {
+      "qid": "Q062",
+      "category": "exact_term",
+      "question": "FastAPI 的 RequestValidationError 与 Pydantic ValidationError 是什么关系？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "f2a7cce7861fb835",
+          "anchor": "是 Pydantic 的"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/handling-errors.md"
+    },
+    {
+      "qid": "Q063",
+      "category": "exact_term",
+      "question": "FastAPI 覆盖 HTTPException 默认处理器时应该导入哪一个类注册到 exception_handler？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "f2a7cce7861fb835",
+          "anchor": "应该注册到来自 Star"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/handling-errors.md"
+    },
+    {
+      "qid": "Q064",
+      "category": "exact_term",
+      "question": "FastAPI 声明接收同名重复请求头如多个 X-Token 应该使用什么 Python 类型标注？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "993143be7a35ed6d",
+          "anchor": "类型声明中可以使用 `list` 定义多个请求头"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/header-params.md"
+    },
+    {
+      "qid": "Q065",
+      "category": "exact_term",
+      "question": "FastAPI 路径操作装饰器中 status_code 参数和 fastapi.status 快捷变量怎么用？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "5b549e99ffa26065",
+          "anchor": "可以使用 `fastapi.status` 中的快捷变量"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/response-status-code.md"
+    },
+    {
+      "qid": "Q066",
+      "category": "exact_term",
+      "question": "FastAPI 使用 Path 和 Query 声明数值大小校验时的 gt、ge、lt、le 分别代表什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "c445b1d82bb1a5fa",
+          "anchor": "大于等于（`g`reater than or `e`qual）"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/path-params-numeric-validations.md"
+    },
+    {
+      "qid": "Q067",
+      "category": "exact_term",
+      "question": "如果想要路由参数接收固定几个合法枚举字符串，在 FastAPI 里怎么定义？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "d0d62fe8aaec8231",
+          "anchor": "导入 `Enum` 并创建继承自 `str` 和 `Enum` 的子类"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/path-params.md"
+    },
+    {
+      "qid": "Q068",
+      "category": "exact_term",
+      "question": "在 FastAPI 中想要一个查询参数可以在 URL 里出现多次（例如 ?q=foo&q=bar）怎么写？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "41d466ff7a20a1d2",
+          "anchor": "声明一个可在 URL 中出现多次的查询参数"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/query-params-str-validations.md"
+    },
+    {
+      "qid": "Q069",
+      "category": "exact_term",
+      "question": "FastAPI 声明同时包含上传文件 bytes/UploadFile 和表单字段时为什么不能再声明 Body JSON？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "4bdd6e30f755fe97",
+          "anchor": "不能同时声明要接收 JSON 的 `Body` 字段"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/request-forms-and-files.md"
+    },
+    {
+      "qid": "Q070",
+      "category": "exact_term",
+      "question": "FastAPI 响应模型中 response_model_include 和 response_model_exclude 有什么作用？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "8ea57977bdd1ace5",
+          "anchor": "从输出中移除一些数据"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/response-model.md"
+    },
+    {
+      "qid": "Q071",
+      "category": "paraphrase",
+      "question": "为什么大家拿 Nginx 配静态网页作为学容器化的第一个例子？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "3c67af0103ac283f",
+          "anchor": "它展现了 Docker 工作流的三个核心阶段"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/01_introduction/1.1_quickstart.md"
+    },
+    {
+      "qid": "Q072",
+      "category": "paraphrase",
+      "question": "同样一台 64G 内存的物理机，跑传统虚拟机比跑容器大约少掉多少可用内存？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "f2cbb7a2da983705",
+          "anchor": "实际可用于应用的内存可能只有约 18GB"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/01_introduction/1.3_why.md"
+    },
+    {
+      "qid": "Q073",
+      "category": "paraphrase",
+      "question": "在什么业务需求下反而不应该硬上容器而应该选传统虚拟机？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "f2cbb7a2da983705",
+          "anchor": "容器共享宿主机内核，隔离性不如虚拟机"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/01_introduction/1.3_why.md"
+    },
+    {
+      "qid": "Q074",
+      "category": "paraphrase",
+      "question": "为什么镜像可以反复用来启十几个互不干扰的运行实例自身却不会变脏？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "50bc2533ab917678",
+          "anchor": "镜像本身保持不变"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/02_basic_concept/2.1_image.md"
+    },
+    {
+      "qid": "Q075",
+      "category": "paraphrase",
+      "question": "镜像标签 latest 生产里不敢乱用的真正原因是什么，怎样保证每次拉到的包严格一模一样？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "2a700edceb4e8def",
+          "anchor": "优先使用镜像摘要（SHA256）而非标签"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/04_image/4.1_pull.md"
+    },
+    {
+      "qid": "Q076",
+      "category": "paraphrase",
+      "question": "同样一份文件在本地给了一个镜像两个不同的版本代号会占双份硬盘吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "06dd9f555ca442a1",
+          "anchor": "只占用一份存储空间"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/04_image/4.2_list.md"
+    },
+    {
+      "qid": "Q077",
+      "category": "paraphrase",
+      "question": "为什么老司机都反对在线上环境通过手工进容器敲命令再打成新镜像交付？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "b201f3aa2f6f591f",
+          "anchor": "将会导致镜像极为臃肿"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/04_image/4.4_commit.md"
+    },
+    {
+      "qid": "Q078",
+      "category": "paraphrase",
+      "question": "在容器里把基础镜像自带的某个旧文件删掉，底层只读镜像里的文件真的被抹掉了吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "bde8a16df626bcf7",
+          "anchor": "当容器删除某个文件时"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/04_image/4.7_internal.md"
+    },
+    {
+      "qid": "Q079",
+      "category": "paraphrase",
+      "question": "为什么建议把用户加入专门的用户组时必须警惕等价于管理员的安全隐患？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "079eecac2989c470",
+          "anchor": "只有 `root` 用户和 `docker` 组的用户才可以访问"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/03_install/3.1_ubuntu.md"
+    },
+    {
+      "qid": "Q080",
+      "category": "paraphrase",
+      "question": "为什么线上环境装容器引擎不推荐一行 curl 官网便捷脚本而推荐走系统包源？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "079eecac2989c470",
+          "anchor": "可以像管理其他系统软件包一样升级、回滚和锁定版本"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/03_install/3.1_ubuntu.md"
+    },
+    {
+      "qid": "Q081",
+      "category": "paraphrase",
+      "question": "在树莓派这类小型 ARM 开发板上跑容器最常遇到的两大硬瓶颈是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "b8b79fd3af252d3c",
+          "anchor": "磁盘 I/O 是主要瓶颈"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/03_install/3.5_raspberry-pi.md"
+    },
+    {
+      "qid": "Q082",
+      "category": "paraphrase",
+      "question": "国内以前公开的免费镜像加速站大面积关停后现在拉镜像推荐怎么解？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "283ff011fb96f2ae",
+          "anchor": "优先使用自建 pull-through cache"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/03_install/3.9_mirror.md"
+    },
+    {
+      "qid": "Q083",
+      "category": "paraphrase",
+      "question": "用导出tar压缩包在离线机之间倒腾容器状态，为什么原来镜像里的构建历史全没了？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "8738a9619e1260b1",
+          "anchor": "容器快照文件将丢弃所有的历史记录和元数据信息"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/05_container/5.5_import_export.md"
+    },
+    {
+      "qid": "Q084",
+      "category": "paraphrase",
+      "question": "在公司 CI 流水线里明明已经登录过账号，拉公开镜像怎么还是碰到了 429 频控？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ece6414e979216e1",
+          "anchor": "根据网络出口 IP（IPv4 或 IPv6 /64 子网）计算整体请求频率"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/06_repository/6.1_dockerhub.md"
+    },
+    {
+      "qid": "Q085",
+      "category": "paraphrase",
+      "question": "Web 程序死循环把 CPU 跑满但进程没崩掉，容器状态检测怎么识别出服务其实已经僵死了？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "337b4b114d4bae9d",
+          "anchor": "定期执行指定的检查命令，根据返回值判断容器是否"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.12_healthcheck.md"
+    },
+    {
+      "qid": "Q086",
+      "category": "paraphrase",
+      "question": "用脚手架或基础镜像把公共构建流程抽成模板让子项目自动继承编译怎么实现？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "4199a158851278b4",
+          "anchor": "只有当以当前镜像为基础镜像去构建下一级镜像时才会被执行"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.13_onbuild.md"
+    },
+    {
+      "qid": "Q087",
+      "category": "paraphrase",
+      "question": "把代码仓库里隐藏文件和本地依赖目录一股脑打进构建流程把包撑到 2GB 怎么避坑？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "a87499540b765f47",
+          "anchor": "把整个构建上下文复制进镜像"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.2_copy.md"
+    },
+    {
+      "qid": "Q088",
+      "category": "paraphrase",
+      "question": "只把普通本地源码放进镜像时，大家常选比较死板的那条指令而不是带自动解压功能那条的原因是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "7b894af9bfc45a3a",
+          "anchor": "它不是 `COPY` 的通用替代品"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.3_add.md"
+    },
+    {
+      "qid": "Q089",
+      "category": "paraphrase",
+      "question": "怎么设计一个镜像让使用者运行 docker run 时后面跟的命令行参数直接变成它的主程序参数？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ed9df47bb9a621cf",
+          "anchor": "ENTRYPOINT 定义的命令不会被 `docker run` 的参数覆盖"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.5_entrypoint.md"
+    },
+    {
+      "qid": "Q090",
+      "category": "paraphrase",
+      "question": "往镜像构建过程中塞私有仓库密码为什么不能随手写进环境变量或普通构建参数里？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "894467da258eb19b",
+          "anchor": "构建参数和环境变量可能进入镜像元数据或历史记录"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.7_arg.md"
+    },
+    {
+      "qid": "Q091",
+      "category": "paraphrase",
+      "question": "如果构建镜像时刚声明过持久化匿名卷，紧接着下一行往那个目录写文件会怎样？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "25f88a2aeae06e20",
+          "anchor": "一旦该路径挂载了卷，卷会遮蔽镜像内同路径的内容"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.8_volume.md"
+    },
+    {
+      "qid": "Q092",
+      "category": "paraphrase",
+      "question": "从容器里删掉后数据还能在下次换新容器挂载继续读出来的数据保存方式存放在宿主机哪里？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "1c3c123d0cc33532",
+          "anchor": "/var/lib/docker/volumes/"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/08_data/8.1_volume.md"
+    },
+    {
+      "qid": "Q093",
+      "category": "paraphrase",
+      "question": "内存临时挂载方式停机就清零，能拿它当绝对不会写入硬盘的机密缓存保险箱吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "8573286470e24592",
+          "anchor": "部分数据可能受系统交换机制影响"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/08_data/8.3_tmpfs.md"
+    },
+    {
+      "qid": "Q094",
+      "category": "paraphrase",
+      "question": "为什么同一个编排文件里的前端容器写 localhost:3000 调后端总是超时连不上？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "aa1071ce94c1b601",
+          "anchor": "localhost` 在容器内部只指向容器自己"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/09_network/9.3_custom_network.md"
+    },
+    {
+      "qid": "Q095",
+      "category": "paraphrase",
+      "question": "以前老项目里通过链接参数连两个容器的写法现在还能直接照搬吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "312eee5b67da6b4b",
+          "anchor": "已经被废弃**，不建议在新项目中使用"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/09_network/9.4_container_linking.md"
+    },
+    {
+      "qid": "Q096",
+      "category": "paraphrase",
+      "question": "从宿主机访问容器服务时，容器内日志里打印出来的客户端来源 IP 怎么老显示成网桥网关？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "f41122a76cf9a7da",
+          "anchor": "iptables 规则将其目标地址修改为容器 IP 并转发"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/09_network/9.5_port_mapping.md"
+    },
+    {
+      "qid": "Q097",
+      "category": "paraphrase",
+      "question": "多业务系统共处一台机器怎么阻止前端页面容器直接探测或连上内网数据库容器？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "be422d07a1365124",
+          "anchor": "前端容器无法直接访问数据库网络"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/09_network/9.6_network_isolation.md"
+    },
+    {
+      "qid": "Q098",
+      "category": "paraphrase",
+      "question": "为什么在构建脚本里把包的缓存目录挂载加速时，不能指望把编译产物直接只留在缓存目录里？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "b65640afd49829da",
+          "anchor": "缓存目录可能被并发构建改写，也可能被 GC 清理"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/10_buildx/10.1_buildkit.md"
+    },
+    {
+      "qid": "Q099",
+      "category": "paraphrase",
+      "question": "拉取官方基础镜像的时候，为什么同一行仓库名在不同 CPU 电脑上能自动下到对应版本？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0150ce9603fefbf2",
+          "anchor": "Manifest list 是一个包含了多个指向不同架构镜像的 manifest"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/10_buildx/10.3_multi-arch-images.md"
+    },
+    {
+      "qid": "Q100",
+      "category": "paraphrase",
+      "question": "同一份多容器编排配置想在开发和线上环境微调局部参数，不想复制两整份文件怎么办？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "92cda6d76b229bd4",
+          "anchor": "通过 `compose.override.yaml` 实现多环境适配"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/11_compose/11.1_introduction.md"
+    },
+    {
+      "qid": "Q101",
+      "category": "paraphrase",
+      "question": "一个多服务项目里我只改了其中某一个服务的配置，重启它时怎么避免把依赖的数据库一并重建？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "6e4f729ce19d397d",
+          "anchor": "重新部署某个服务"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/11_compose/11.4_commands.md"
+    },
+    {
+      "qid": "Q102",
+      "category": "paraphrase",
+      "question": "程序明明已经在容器里跑起来了，映射出来的宿主机端口从外面死活 curl 不通主要排查哪一点？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "930a60d2654e96b4",
+          "anchor": "确认应用监听地址是 `0.0.0.0` 而不是 `127.0.0.1`"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/appendix/debug.md"
+    },
+    {
+      "qid": "Q103",
+      "category": "paraphrase",
+      "question": "在 X86 电脑上强行跑别人打出来的纯 ARM 镜像报错 exec format error 怎么排查和修复？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "d322b2b6fbca257c",
+          "anchor": "架构不匹配（如在 x86 上跑 ARM 镜像）"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/appendix/faq/errors.md"
+    },
+    {
+      "qid": "Q104",
+      "category": "paraphrase",
+      "question": "宿主机内核里究竟靠哪套机制把容器的进程视野隔离开让它以为自己独占系统？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0f787ce8a80e3a1c",
+          "anchor": "Linux 内核提供的资源隔离机制"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/12_implementation/12.2_namespace.md"
+    },
+    {
+      "qid": "Q105",
+      "category": "paraphrase",
+      "question": "容器生态里如果不装带守护进程的完整客户端，还有什么只靠命令行操作且兼容 OCI 标准的工具链？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "582d6c9b630aff1a",
+          "anchor": "无需守护进程（daemonless）即可工作"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/17_ecosystem/17.4_buildah.md"
+    },
+    {
+      "qid": "Q106",
+      "category": "paraphrase",
+      "question": "接口收到业务校验逻辑无法直接声明的小状态码切换需求（有就更新返 200、没有就新建返 201）怎么回包？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "517fd43e539b49ff",
+          "anchor": "当这些条目不存在时，会自动创建并返回 201"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/additional-status-codes.md"
+    },
+    {
+      "qid": "Q107",
+      "category": "paraphrase",
+      "question": "怎么把一个带参数的校验器做成可配置的通用依赖类，而不用写好几个雷同函数？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "62f148f023d0fcdf",
+          "anchor": "把待检验的固定内容定义为参数"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/advanced-dependencies.md"
+    },
+    {
+      "qid": "Q108",
+      "category": "paraphrase",
+      "question": "Web 接口藏在反向代理路径前缀后面时，浏览器打开接口文档页老是找不到规范 JSON 怎么修？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "7979002454bbe201",
+          "anchor": "只在把请求传送给 Uvicorn 之前才会**移除路径前缀**"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/behind-a-proxy.md"
+    },
+    {
+      "qid": "Q109",
+      "category": "paraphrase",
+      "question": "上线推理接口时总不能每个用户请求进来都重新从硬盘读一遍大权重模型，框架原生有啥生命周期钩子？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "d7b3d52a16ee5172",
+          "anchor": "假设加载模型可能**需要相当长的时间**"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/events.md"
+    },
+    {
+      "qid": "Q110",
+      "category": "paraphrase",
+      "question": "后台改完字段后如果能自动联动重新生成前端请求 SDK，开发阶段最直观的收益是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "c12ad2ee8fe7bcf3",
+          "anchor": "在开发周期的早期**检测到许多错误**"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/generate-clients.md"
+    },
+    {
+      "qid": "Q111",
+      "category": "paraphrase",
+      "question": "怎么让生成的客户端 SDK 方法名和自定义操作标识更清爽，不用框架默认的拼接生成函数？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "c12ad2ee8fe7bcf3",
+          "anchor": "作为 `generate_unique_id_function` 参数传递给 **FastAPI**"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/generate-clients.md"
+    },
+    {
+      "qid": "Q112",
+      "category": "paraphrase",
+      "question": "校验用户名密码时不希望攻击者通过测量响应微秒差距把密码一位位试出来该用哪个内置函数？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "3e636f2c621284c5",
+          "anchor": "secrets.compare_digest()"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/security/http-basic-auth.md"
+    },
+    {
+      "qid": "Q113",
+      "category": "paraphrase",
+      "question": "构建对外开放的第三方授权登录中心而不是给自己前端用，安全手册建议别用密码流而是什么流？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "591baa2e8452cd4a",
+          "anchor": "第三方身份验证应用最终建议使用隐式流"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/security/oauth2-scopes.md"
+    },
+    {
+      "qid": "Q114",
+      "category": "paraphrase",
+      "question": "接口里直接拿底层原生对象流式读出请求体数据时，框架还会帮你做自动字段校验吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "8b27810f4444e948",
+          "anchor": "不会验证、转换和存档数据"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/using-request-directly.md"
+    },
+    {
+      "qid": "Q115",
+      "category": "paraphrase",
+      "question": "想在旧的 Flask 老系统上边平滑迁移边让新路由走新异步框架，能把老应用挂进去一起跑吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "fe273662ea7893a1",
+          "anchor": "路径下的请求将会被 Flask 应用处理"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/wsgi.md"
+    },
+    {
+      "qid": "Q116",
+      "category": "paraphrase",
+      "question": "平时写 Web 服务总听说异步吞吐比同步阻塞好，到底是因为 CPU 变快了还是因为省下了大量等待？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "9db9cdd0046a025a",
+          "anchor": "在需要大量等待的特定场景下效果更好"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/async.md"
+    },
+    {
+      "qid": "Q117",
+      "category": "paraphrase",
+      "question": "为什么框架自身再快，底线性能也绝对不可能超越它所基于的网络底层库？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "67843e33e7b68a58",
+          "anchor": "因此 FastAPI 不能比 Starlette 更快"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/benchmarks.md"
+    },
+    {
+      "qid": "Q118",
+      "category": "paraphrase",
+      "question": "单台云主机上有两块网卡对应两个服务同时想抢 443 端口提供不同域名证书怎么办？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0d1518b442696702",
+          "anchor": "服务器中只有一个进程**可以侦听特定"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/deployment/https.md"
+    },
+    {
+      "qid": "Q119",
+      "category": "paraphrase",
+      "question": "系统环境变量传入数字或布尔开关时程序读进来会自己变成整数吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "68e8656e7f5a296a",
+          "anchor": "从环境变量中读取的**任何值**在 Python 中都将是一个 `str`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/environment-variables.md"
+    },
+    {
+      "qid": "Q120",
+      "category": "paraphrase",
+      "question": "只靠标准 Python 类型标注声明变量后，不需要额外学习特殊模式语法就能得到什么优势？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "2327289bb4d3acf1",
+          "anchor": "只需要使用标准的 **Python 及更高版本**"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/index.md"
+    },
+    {
+      "qid": "Q121",
+      "category": "paraphrase",
+      "question": "给代码写接口时同时把两个带各自路由参数和查询参数的字段按任意顺序混排在参数列表里，会出错吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "c445b1d82bb1a5fa",
+          "anchor": "对 **FastAPI** 来说这无关紧要"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/path-params-numeric-validations.md"
+    },
+    {
+      "qid": "Q122",
+      "category": "paraphrase",
+      "question": "怎么区分函数签名里的一个普通参数到底是解析 URL 问号后面的参数还是路径花括号里的参数？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "e0378a315c1a9b84",
+          "anchor": "声明的参数不是路径参数时，路径操作函数会把该参数自动解释为**查询**参数"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/query-params.md"
+    },
+    {
+      "qid": "Q123",
+      "category": "paraphrase",
+      "question": "登录接口遵照标准提交账号密码时，前端能不能包成 JSON 传给后端或者把字段改叫 email？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "f42d7e1ef6ba2dcd",
+          "anchor": "这两个字段必须命名为 `username` 和 `password`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/security/simple-oauth2.md"
+    },
+    {
+      "qid": "Q124",
+      "category": "paraphrase",
+      "question": "明明已经写好登录校验依赖了，如果只想放行启用状态没被封禁的账号还要怎么嵌套？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "f42d7e1ef6ba2dcd",
+          "anchor": "再创建一个依赖项 `get_current_active_user`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/security/simple-oauth2.md"
+    },
+    {
+      "qid": "Q125",
+      "category": "paraphrase",
+      "question": "用同一份数据库表模型又接客户端输入又原封不动返给浏览器容易出什么安全漏洞？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "1418d65cf0e44827",
+          "anchor": "不会包括 `secret_name`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/sql-databases.md"
+    },
+    {
+      "qid": "Q126",
+      "category": "paraphrase",
+      "question": "数据库里记录更新时只改用户提交的那几个字段、保留其他未提交字段原状，更新模型怎么写？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "1418d65cf0e44827",
+          "anchor": "所有字段都是**可选的**（它们都有默认值）"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/sql-databases.md"
+    },
+    {
+      "qid": "Q127",
+      "category": "paraphrase",
+      "question": "如果代码里直接把函数返回类型写成字典而不是写进装饰器里，框架推荐怎么声明响应格式约束？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "8ea57977bdd1ace5",
+          "anchor": "响应模型在参数中被声明"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/response-model.md"
+    },
+    {
+      "qid": "Q128",
+      "category": "paraphrase",
+      "question": "在接口文档装饰器里加 example 参数如果填了不符合规则的示范值，请求进来时框架会拦截吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "f847ea8db4a841f3",
+          "anchor": "传递的那些额外参数不会添加任何验证"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/schema-extra-example.md"
+    },
+    {
+      "qid": "Q129",
+      "category": "paraphrase",
+      "question": "同一请求路径里多个依赖项都挂了同一个公共查库依赖，会重复查三次库吗，怎么取消缓存？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "27a00b37a0f089f2",
+          "anchor": "在处理同一请求时，只调用一次该子依赖项"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/dependencies/sub-dependencies.md"
+    },
+    {
+      "qid": "Q130",
+      "category": "paraphrase",
+      "question": "把一块独立静态网页挂载到主应用后，主页面的交互式文档里看得到这些静态子路径吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "c448af4787428c7f",
+          "anchor": "来自你主应用的文档不会包含已挂载应用的任何东西"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/static-files.md"
+    },
+    {
+      "qid": "Q131",
+      "category": "paraphrase",
+      "question": "用编辑器断点直接跑后端接口调试时，为什么必须在入口加上 if __name__ == '__main__'？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "8908f9d03c6d8363",
+          "anchor": "如果你是导入这个模块（文件）就不会这样"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/debugging.md"
+    },
+    {
+      "qid": "Q132",
+      "category": "paraphrase",
+      "question": "怎么给第三方回调我方服务后的 webhook 通知接口生成一份干净漂亮的在线说明文档？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ba3faaf5fac84def",
+          "anchor": "有一个 `webhooks` 属性可以用来定义网络钩子"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/openapi-webhooks.md"
+    },
+    {
+      "qid": "Q133",
+      "category": "paraphrase",
+      "question": "把返回数据手动丢进通用响应对象后为什么有时序列化 datetime 会报错？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "fbd9e7289ca8b0c7",
+          "anchor": "如果不首先将 Pydantic 模型转换为 `dict`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/response-directly.md"
+    },
+    {
+      "qid": "Q134",
+      "category": "paraphrase",
+      "question": "线上生产环境装库的时候为什么文档提醒把所有可选套件分开按需安装，而不是直接装全家桶？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ba3efa450d069514",
+          "anchor": "假如你想将应用程序部署到生产环境"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/index.md"
+    },
+    {
+      "qid": "Q135",
+      "category": "paraphrase",
+      "question": "不同工程都需要装互相冲突的老版本库时怎么做到一台机器互不干扰？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "59ee4763431625a7",
+          "anchor": "隔离你为每个工程安装的包"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/virtual-environments.md"
+    },
+    {
+      "qid": "Q136",
+      "category": "paraphrase",
+      "question": "当请求处理完需要发封确认邮件但不想让前端一直卡着转圈等发送完成，后台机制怎么用？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "08126e0ac2e377ba",
+          "anchor": "在返回响应后运行的后台任务"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/background-tasks.md"
+    },
+    {
+      "qid": "Q137",
+      "category": "paraphrase",
+      "question": "在网页端把 Swagger 文档展开时想关掉深度链接定位等默认行为，参数往哪里传？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "260fa65a92bc1fe6",
+          "anchor": "传递 `swagger_ui_parameters` 参数"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/how-to/configure-swagger-ui.md"
+    },
+    {
+      "qid": "Q138",
+      "category": "paraphrase",
+      "question": "前端表单传上来的键值对字段名被写死限制了，客户端多塞了没声明的字段想直接报 422 拒收怎么配？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ac3abbe241910c5f",
+          "anchor": "您可能希望将表单字段**限制**为仅在 Pydantic 模型中声明过的字段"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/request-form-models.md"
+    },
+    {
+      "qid": "Q139",
+      "category": "paraphrase",
+      "question": "如果只想看接口文档里函数前两行简介，不想把内部给文档生成工具留的备注也暴露在 Swagger UI 上怎么截断？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "549a0578e50ef455",
+          "anchor": "剩余部分不会出现在文档中"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/path-operation-advanced-configuration.md"
+    },
+    {
+      "qid": "Q140",
+      "category": "paraphrase",
+      "question": "如果已经写完所有路由才想到把接口的唯一操作名统一改掉，能批量遍历修改吗？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "549a0578e50ef455",
+          "anchor": "重写每个 *路径操作* 的 `operation_id`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/path-operation-advanced-configuration.md"
+    },
+    {
+      "qid": "Q141",
+      "category": "multi_point",
+      "question": "Docker 容器与传统虚拟机在启动速度、内存占用以及隔离级别上有哪三处核心差异？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "cad04a6f38ac0d94",
+          "anchor": "| **隔离级别** | 进程级隔离"
+        },
+        {
+          "doc_id": "f2cbb7a2da983705",
+          "anchor": "只需付出很少的基础开销"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/01_introduction/1.2_what.md, data/corpus/raw/docker_practice/01_introduction/1.3_why.md"
+    },
+    {
+      "qid": "Q142",
+      "category": "multi_point",
+      "question": "镜像内部通常包含哪几类主要内容，它的只读特性决定了容器怎么写入数据？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "50bc2533ab917678",
+          "anchor": "镜像是 **只读** 的"
+        },
+        {
+          "doc_id": "bde8a16df626bcf7",
+          "anchor": "所有的写操作都在容器层这里"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/02_basic_concept/2.1_image.md, data/corpus/raw/docker_practice/04_image/4.7_internal.md"
+    },
+    {
+      "qid": "Q143",
+      "category": "multi_point",
+      "question": "在 Linux 容器隔离里 PID、NET、MNT、UTS 四个 Namespace 分别隔离了什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "648c0914bc533328",
+          "anchor": "独立的网络栈、IP 地址、端口"
+        },
+        {
+          "doc_id": "648c0914bc533328",
+          "anchor": "独立的根目录和挂载点"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/02_basic_concept/2.2_container.md, data/corpus/raw/docker_practice/02_basic_concept/2.2_container.md"
+    },
+    {
+      "qid": "Q144",
+      "category": "multi_point",
+      "question": "为什么容器共享内核后 Namespace 仍不是绝对安全边界，需要强隔离时可用什么方案？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0f787ce8a80e3a1c",
+          "anchor": "所有容器共享宿主机内核"
+        },
+        {
+          "doc_id": "0f787ce8a80e3a1c",
+          "anchor": "可考虑 gVisor、Kata Containers 等安全容器方案"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/12_implementation/12.2_namespace.md, data/corpus/raw/docker_practice/12_implementation/12.2_namespace.md"
+    },
+    {
+      "qid": "Q145",
+      "category": "multi_point",
+      "question": "企业级私有镜像仓库常见的开源方案与公有云托管服务分别有哪些？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "056b8ddeb7d5fcc5",
+          "anchor": "功能全面（用户管理、漏洞扫描、镜像签名）"
+        },
+        {
+          "doc_id": "90352a72aa2d6a19",
+          "anchor": "自动检测镜像中的漏洞和恶意代码"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/02_basic_concept/2.3_repository.md, data/corpus/raw/docker_practice/16_cloud/16.3_alicloud.md"
+    },
+    {
+      "qid": "Q146",
+      "category": "multi_point",
+      "question": "搭建私有 docker-registry 若需生成 HTPasswd 登录凭据以及允许内网非 HTTPS 推拉应注意什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "22599b6225a88da0",
+          "anchor": "会将密码明文暴露在 shell 历史记录"
+        },
+        {
+          "doc_id": "6421b40ba80cba82",
+          "anchor": "会关闭该地址的 TLS 校验"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/06_repository/6.3_registry_auth.md, data/corpus/raw/docker_practice/06_repository/6.2_registry.md"
+    },
+    {
+      "qid": "Q147",
+      "category": "multi_point",
+      "question": "Dockerfile 使用 ADD 与 COPY 的详细对比中，各自有哪些独占能力和推荐度区别？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "7b894af9bfc45a3a",
+          "anchor": "普通复制始终优先 COPY"
+        },
+        {
+          "doc_id": "b2d94db052c6aa2e",
+          "anchor": "自动提取到镜像中"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.3_add.md, data/corpus/raw/docker_practice/appendix/best_practices.md"
+    },
+    {
+      "qid": "Q148",
+      "category": "multi_point",
+      "question": "对比多阶段构建把所有步骤堆进单阶段 Dockerfile 与按阶段命名拷贝各自解决什么问题？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "735e35355a7f4965",
+          "anchor": "源代码存在泄露的风险"
+        },
+        {
+          "doc_id": "735e35355a7f4965",
+          "anchor": "通过已命名阶段（`as builder`）从上一阶段的镜像中复制文件"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.17_multistage_builds.md, data/corpus/raw/docker_practice/07_dockerfile/7.17_multistage_builds.md"
+    },
+    {
+      "qid": "Q149",
+      "category": "multi_point",
+      "question": "Dockerfile 中 CMD 与 ENTRYPOINT 在什么情况下该选哪一个，两者遇上参数覆盖行为有何不同？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "dd1f958f35c138e6",
+          "anchor": "如果用户在 `docker run` 时提供命令，CMD 会被覆盖"
+        },
+        {
+          "doc_id": "ed9df47bb9a621cf",
+          "anchor": "把容器变成一个命令"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/07_dockerfile/7.4_cmd.md, data/corpus/raw/docker_practice/07_dockerfile/7.5_entrypoint.md"
+    },
+    {
+      "qid": "Q150",
+      "category": "multi_point",
+      "question": "Dockerfile 用 USER 切换非 root 运行时要注意 UID 哪一点，以及合并指令外还有哪些最佳实践？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "b2d94db052c6aa2e",
+          "anchor": "显式的指定一个 UID/GID"
+        },
+        {
+          "doc_id": "7743aef52c06da81",
+          "anchor": "使用 .dockerignore 文件排除不必要的文件"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/appendix/best_practices.md, data/corpus/raw/docker_practice/07_dockerfile/7.16_references.md"
+    },
+    {
+      "qid": "Q151",
+      "category": "multi_point",
+      "question": "挂载数据时 --mount 与 -v 在不存在的宿主机目录处理上有何不同，Bind Mount 与 Volume 各自适合什么场景？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "1c3c123d0cc33532",
+          "anchor": "宿主机路径不存在会报错"
+        },
+        {
+          "doc_id": "1c3c123d0cc33532",
+          "anchor": "生产数据持久化 | 开发时同步代码"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/08_data/8.1_volume.md, data/corpus/raw/docker_practice/08_data/8.1_volume.md"
+    },
+    {
+      "qid": "Q152",
+      "category": "multi_point",
+      "question": "Docker 的默认 bridge、host、none 和 overlay 网络模式分别适用于什么场景？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "65520a9d5cc3d7cd",
+          "anchor": "容器直接使用宿主机网络栈"
+        },
+        {
+          "doc_id": "65520a9d5cc3d7cd",
+          "anchor": "Docker Swarm 集群"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/09_network/9.2_network_types.md, data/corpus/raw/docker_practice/09_network/9.2_network_types.md"
+    },
+    {
+      "qid": "Q153",
+      "category": "multi_point",
+      "question": "Docker 原生网络底层靠哪两个 Linux 内核对象把容器 eth0 接到网桥，外部请求靠什么转发进来？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "3b31a729cf839a27",
+          "anchor": "创建一对虚拟接口"
+        },
+        {
+          "doc_id": "f41122a76cf9a7da",
+          "anchor": "使用 `docker-proxy` 进程（用户态）或 `iptables` DNAT 规则"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/12_implementation/12.6_network.md, data/corpus/raw/docker_practice/09_network/9.5_port_mapping.md"
+    },
+    {
+      "qid": "Q154",
+      "category": "multi_point",
+      "question": "对比 Classic Graph Drivers (overlay2) 与新式 containerd snapshotters 存储引擎带来哪些新特性？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "6120fee7b3fa7db8",
+          "anchor": "本地免拉取查看多平台镜像 index manifest"
+        },
+        {
+          "doc_id": "34d58274e3f6d828",
+          "anchor": "不再维护自己的一套 graphdriver"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/12_implementation/12.4_ufs.md, data/corpus/raw/docker_practice/12_implementation/12.1_arch.md"
+    },
+    {
+      "qid": "Q155",
+      "category": "multi_point",
+      "question": "Docker Compose 文件中服务与项目概念如何定义，以及动态读取环境变量有哪两种方式？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "070747c32caa1e2d",
+          "anchor": "由一组关联的应用容器组成的一个完整业务单元"
+        },
+        {
+          "doc_id": "ae1752d640786e57",
+          "anchor": "动态读取主机的系统环境变量和当前目录下的 `.env` 文件中的变量"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/11_compose/11.3_usage.md, data/corpus/raw/docker_practice/11_compose/11.5_compose_file.md"
+    },
+    {
+      "qid": "Q156",
+      "category": "multi_point",
+      "question": "将 Django 项目用 Compose 部署从开发切换到生产时，Web 服务器、DEBUG 及密码管理应做哪些改动？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "b6d3121f8efd4949",
+          "anchor": "`gunicorn` + Nginx"
+        },
+        {
+          "doc_id": "b6d3121f8efd4949",
+          "anchor": "使用 Docker Secrets 或外部密钥管理"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/11_compose/11.6_django.md, data/corpus/raw/docker_practice/11_compose/11.6_django.md"
+    },
+    {
+      "qid": "Q157",
+      "category": "multi_point",
+      "question": "Kubernetes 控制平面里的 apiserver、scheduler 与工作节点上的 kubelet 各自负责什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "352f7a2bb050a962",
+          "anchor": "提供一套 RESTful 的"
+        },
+        {
+          "doc_id": "352f7a2bb050a962",
+          "anchor": "负责具体的容器生命周期管理"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/13_kubernetes_concepts/13.3_design.md, data/corpus/raw/docker_practice/13_kubernetes_concepts/13.3_design.md"
+    },
+    {
+      "qid": "Q158",
+      "category": "multi_point",
+      "question": "Kubernetes 中 Gateway API 替代 Ingress 以及 Pod Security Standards 替代 PSP 分别基于什么考量？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "e97fe49a297e7db2",
+          "anchor": "原 `kubernetes/ingress-nginx` 项目已于 2026 年 3 月退役"
+        },
+        {
+          "doc_id": "e97fe49a297e7db2",
+          "anchor": "在命名空间级别执行"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/13_kubernetes_concepts/13.4_advanced.md, data/corpus/raw/docker_practice/13_kubernetes_concepts/13.4_advanced.md"
+    },
+    {
+      "qid": "Q159",
+      "category": "multi_point",
+      "question": "对比 K8s 本地集群工具 Kind 与轻量级发行版 K3s 在底层架构和核心特性上的差异。",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "626ae6a679ee0e9e",
+          "anchor": "使用 Docker 容器作为节点运行本地 Kubernetes 集群"
+        },
+        {
+          "doc_id": "a90c624b7df9a5d1",
+          "anchor": "使用 SQLite 作为默认数据存储"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/14_kubernetes_setup/14.4_kind.md, data/corpus/raw/docker_practice/14_kubernetes_setup/14.5_k3s.md"
+    },
+    {
+      "qid": "Q160",
+      "category": "multi_point",
+      "question": "etcd 分布式键值存储使用哪种一致性算法、面向客户端的通信协议以及底层键空间如何组织？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ea1139e354cd4f12",
+          "anchor": "一套通过选举主节点来实现分布式系统一致性的算法"
+        },
+        {
+          "doc_id": "6df4a4912d2a6e86",
+          "anchor": "在键的组织上采用了层次化的空间结构"
+        }
+      ],
+      "note": "data/corpus/raw/docker_practice/15_etcd/15.1_intro.md, data/corpus/raw/docker_practice/15_etcd/15.4_etcdctl.md"
+    },
+    {
+      "qid": "Q161",
+      "category": "multi_point",
+      "question": "FastAPI 基于哪两个核心底层库，分别由哪两部分赋予它极高性能和自动数据校验能力？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "2327289bb4d3acf1",
+          "anchor": "归功于 Starlette 和 Pydantic"
+        },
+        {
+          "doc_id": "8248111cde028f43",
+          "anchor": "当数据校验失败时自动生成**错误信息**"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/index.md, data/corpus/raw/fastapi_zh/python-types.md"
+    },
+    {
+      "qid": "Q162",
+      "category": "multi_point",
+      "question": "FastAPI 中同时声明请求体、路径参数和查询参数时，框架按哪三条规则自动识别每个参数来源？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "3a4c4398dfb767b9",
+          "anchor": "**路径**中声明了相同参数的参数，是路径参数"
+        },
+        {
+          "doc_id": "3a4c4398dfb767b9",
+          "anchor": "类型是 **Pydantic 模型**的参数"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/body.md, data/corpus/raw/fastapi_zh/tutorial/body.md"
+    },
+    {
+      "qid": "Q163",
+      "category": "multi_point",
+      "question": "FastAPI 请求体部分更新使用 PATCH 配合 exclude_unset 与输入可选模型各自解决什么问题？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "c707363ae08c729b",
+          "anchor": "只更新用户设置过的值，不用模型中的默认值覆盖"
+        },
+        {
+          "doc_id": "c707363ae08c729b",
+          "anchor": "要把模型中所有的属性标记为可选"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/body-updates.md, data/corpus/raw/fastapi_zh/tutorial/body-updates.md"
+    },
+    {
+      "qid": "Q164",
+      "category": "multi_point",
+      "question": "FastAPI 安全实战里为什么需要把用户模型拆成输入、输出和数据库模型，密码必须怎么存？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0b82b72f531ea62a",
+          "anchor": "千万不要存储用户的明文密码"
+        },
+        {
+          "doc_id": "1418d65cf0e44827",
+          "anchor": "以及一个由数据库生成的 `id`"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/extra-models.md, data/corpus/raw/fastapi_zh/tutorial/sql-databases.md"
+    },
+    {
+      "qid": "Q165",
+      "category": "multi_point",
+      "question": "FastAPI 中使用 yield 编写嵌套子依赖时，退出代码按什么顺序执行，0.106.0 前后在释放时机上有何变化？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "138c14e0bf06d5e2",
+          "anchor": "退出代码是在响应被发送之后再执行"
+        },
+        {
+          "doc_id": "138c14e0bf06d5e2",
+          "anchor": "\"退出代码\"按正确顺序运行"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/dependencies/dependencies-with-yield.md, data/corpus/raw/fastapi_zh/tutorial/dependencies/dependencies-with-yield.md"
+    },
+    {
+      "qid": "Q166",
+      "category": "multi_point",
+      "question": "FastAPI 依赖注入中带 __call__ 的可调用实例依赖和直接传类快捷方式各自适合什么场景？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "62f148f023d0fcdf",
+          "anchor": "把待检验的固定内容定义为参数"
+        },
+        {
+          "doc_id": "d1c9e9f50f46f1be",
+          "anchor": "来创建类本身的一个实例"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/advanced-dependencies.md, data/corpus/raw/fastapi_zh/tutorial/dependencies/classes-as-dependencies.md"
+    },
+    {
+      "qid": "Q167",
+      "category": "multi_point",
+      "question": "FastAPI 里使用路径操作装饰器的 dependencies 参数与全局依赖 app 级别注册分别怎么生效？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "c618813ee121fb6c",
+          "anchor": "就算这些依赖项会返回值，它们的值也不会传递给"
+        },
+        {
+          "doc_id": "d3f064fab7bdbee0",
+          "anchor": "为所有*路径操作*应用该依赖项"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/dependencies/dependencies-in-path-operation-decorators.md, data/corpus/raw/fastapi_zh/tutorial/dependencies/global-dependencies.md"
+    },
+    {
+      "qid": "Q168",
+      "category": "multi_point",
+      "question": "FastAPI 里 OAuth2PasswordBearer、JWT sub 字段以及 OAuth2 Scopes 分别承担什么职责？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "1aaef19183441af1",
+          "anchor": "要把用户标识放在这个键里"
+        },
+        {
+          "doc_id": "591baa2e8452cd4a",
+          "anchor": "还能接收作用域（字符串）列表类型的参数"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/security/oauth2-jwt.md, data/corpus/raw/fastapi_zh/advanced/security/oauth2-scopes.md"
+    },
+    {
+      "qid": "Q169",
+      "category": "multi_point",
+      "question": "FastAPI 中添加中间件的装饰器语法以及自定义响应头在浏览器跨域时的注意事项是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "160840fe0f72a300",
+          "anchor": "@app.middleware(\"http\")"
+        },
+        {
+          "doc_id": "160840fe0f72a300",
+          "anchor": "把它们加到 CORS 配置"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/middleware.md, data/corpus/raw/fastapi_zh/tutorial/middleware.md"
+    },
+    {
+      "qid": "Q170",
+      "category": "multi_point",
+      "question": "FastAPI 中 CORS 预检请求 OPTIONS 的原理，以及 CORSMiddleware 中常用的源列表与方法配置是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "060096337879f81f",
+          "anchor": "发送一个 HTTP `OPTIONS` 请求"
+        },
+        {
+          "doc_id": "060096337879f81f",
+          "anchor": "一个允许跨域请求的 HTTP 方法列表"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/cors.md, data/corpus/raw/fastapi_zh/tutorial/cors.md"
+    },
+    {
+      "qid": "Q171",
+      "category": "multi_point",
+      "question": "在 FastAPI 中想要动态修改响应状态码、Cookie 或响应头，直接返回 Response 与注入临时 Response 参数有什么区别？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0b4a5dad486497d9",
+          "anchor": "声明一个`Response`类型的参数"
+        },
+        {
+          "doc_id": "c33a1fd1d4da6341",
+          "anchor": "不会被 OpenAPI 的"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/response-change-status-code.md, data/corpus/raw/fastapi_zh/advanced/custom-response.md"
+    },
+    {
+      "qid": "Q172",
+      "category": "multi_point",
+      "question": "FastAPI 结合 Pydantic 定义复杂类型校验时，Set 去重与外部 URL 类型各自起什么作用？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "ee40912131cedfc0",
+          "anchor": "即使源数据有重复"
+        },
+        {
+          "doc_id": "ee40912131cedfc0",
+          "anchor": "来自 Pydantic 的外部类型"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/body-nested-models.md, data/corpus/raw/fastapi_zh/tutorial/body-nested-models.md"
+    },
+    {
+      "qid": "Q173",
+      "category": "multi_point",
+      "question": "FastAPI 声明查询参数必填、可选默认 None 以及正则表达式校验分别是如何写的？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "e0378a315c1a9b84",
+          "anchor": "就不要声明默认值"
+        },
+        {
+          "doc_id": "41d466ff7a20a1d2",
+          "anchor": "正则表达式通过以下规则检查接收到的参数值"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/query-params.md, data/corpus/raw/fastapi_zh/tutorial/query-params-str-validations.md"
+    },
+    {
+      "qid": "Q174",
+      "category": "multi_point",
+      "question": "FastAPI 里在路径操作中同时接收多个请求体、单一标量 Body 值分别有什么规则？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "aa670bf6a875654b",
+          "anchor": "指示 **FastAPI** 将其作为请求体的另一个键进行处理"
+        },
+        {
+          "doc_id": "aa670bf6a875654b",
+          "anchor": "在*路径操作*中校验并记录正确的模式"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/body-multiple-params.md, data/corpus/raw/fastapi_zh/tutorial/body-multiple-params.md"
+    },
+    {
+      "qid": "Q175",
+      "category": "multi_point",
+      "question": "FastAPI 如何结合 response_model、status_code 与 responses 参数生成完整的 OpenAPI 多种响应文档？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "287a09d5eb9b0a7c",
+          "anchor": "联合接收来自多个位置的响应信息"
+        },
+        {
+          "doc_id": "287a09d5eb9b0a7c",
+          "anchor": "声明另一个具有状态码 `404` 和`Pydantic`模型"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/additional-responses.md, data/corpus/raw/fastapi_zh/advanced/additional-responses.md"
+    },
+    {
+      "qid": "Q176",
+      "category": "multi_point",
+      "question": "FastAPI 的 OpenAPI 回调 callbacks 与 webhooks 网络钩子在概念和文档生成上有何特点？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "a09fc419c812831c",
+          "anchor": "记录 外部 API"
+        },
+        {
+          "doc_id": "ba3faaf5fac84def",
+          "anchor": "出现在自动生成的**文档 UI** 中"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/openapi-callbacks.md, data/corpus/raw/fastapi_zh/advanced/openapi-webhooks.md"
+    },
+    {
+      "qid": "Q177",
+      "category": "multi_point",
+      "question": "FastAPI 部署在单机容器与多容器集群中时，单进程 per-container 原则与 Prometheus 采集面临什么权衡？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "93a79d9ce96fea02",
+          "anchor": "每个容器运行一个进程"
+        },
+        {
+          "doc_id": "93a79d9ce96fea02",
+          "anchor": "Prometheus 来**读取metrics**"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/deployment/docker.md, data/corpus/raw/fastapi_zh/deployment/docker.md"
+    },
+    {
+      "qid": "Q178",
+      "category": "multi_point",
+      "question": "FastAPI 配置 HTTPS 时为什么说证书与域名而非 IP 绑定，TLS 终止代理靠什么扩展识别单端口多域名？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0d1518b442696702",
+          "anchor": "与域名相关联**，而不是与 IP 地址相关联"
+        },
+        {
+          "doc_id": "0d1518b442696702",
+          "anchor": "使用上面讨论的 **SNI 扩展**"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/deployment/https.md, data/corpus/raw/fastapi_zh/deployment/https.md"
+    },
+    {
+      "qid": "Q179",
+      "category": "multi_point",
+      "question": "FastAPI 测试中同步 TestClient 与异步 httpx 测试各自适用于什么情况，怎么减少重复调用外部计费认证？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "0cb81a4d71409c71",
+          "anchor": "使用标准的 pytest"
+        },
+        {
+          "doc_id": "31e611bc17bb7b79",
+          "anchor": "返回模拟测试用户的自定义依赖项"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/advanced/async-tests.md, data/corpus/raw/fastapi_zh/advanced/testing-dependencies.md"
+    },
+    {
+      "qid": "Q180",
+      "category": "multi_point",
+      "question": "FastAPI 中使用 openapi_tags 组织标签元数据以及在路径装饰器配置 response_description 分别有什么用？",
+      "answerable": true,
+      "gold": [
+        {
+          "doc_id": "6d4debe15458fbcf",
+          "anchor": "传递给 `openapi_tags` 参数"
+        },
+        {
+          "doc_id": "6c4ce9867b323630",
+          "anchor": "`response_description` 只用于描述响应"
+        }
+      ],
+      "note": "data/corpus/raw/fastapi_zh/tutorial/metadata.md, data/corpus/raw/fastapi_zh/tutorial/path-operation-configuration.md"
+    },
+    {
+      "qid": "Q181",
+      "category": "refusal",
+      "question": "CUDA Graph 静态图捕获期间遇到动态内存分配或主机同步操作为什么会报错？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q182",
+      "category": "refusal",
+      "question": "vLLM PagedAttention 中 Block Table 块表如何解决自回归解码阶段的显存外碎片问题？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q183",
+      "category": "refusal",
+      "question": "FlashAttention-2 相比第一代算法在减少非矩阵乘法 FLOPs 和 warp 分工上做了哪些改进？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q184",
+      "category": "refusal",
+      "question": "MySQL InnoDB 存储引擎中 Change Buffer 对二级非唯一索引的异步合并触发条件是什么？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q185",
+      "category": "refusal",
+      "question": "Go 语言运行时 GMP 调度器中 work-stealing 工作窃取算法每次从全局或他人队列拿多少 G？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q186",
+      "category": "refusal",
+      "question": "Linux 内核 epoll 中红黑树与就绪双向链表在水平触发 LT 和边缘触发 ET 下的行为差异是什么？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q187",
+      "category": "refusal",
+      "question": "TCP BBR 拥塞控制算法如何通过周期性探测 BtlBw 与 RTprop 避免缓冲区膨胀？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q188",
+      "category": "refusal",
+      "question": "RoCEv2 无损以太网中 PFC 优先流控引发队头阻塞死锁时 ECN 水线标记应如何配合？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q189",
+      "category": "refusal",
+      "question": "C++20 协程 co_await 挂起状态机帧在堆上分配时如何通过 HALO 逃逸分析做栈上优化？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q190",
+      "category": "refusal",
+      "question": "ClickHouse MergeTree 表引擎后台 Part 合并调度策略和跳数索引粒度设计原则是什么？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q191",
+      "category": "refusal",
+      "question": "Raft 共识算法引入 Pre-Vote 预投票机制具体防止了哪一类网络分区节点导致的任期风暴？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q192",
+      "category": "refusal",
+      "question": "Transformer 架构中 RoPE 旋转位置编码如何通过 YaRN 插值外推到更长上下文窗口？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q193",
+      "category": "refusal",
+      "question": "React 19 Fiber 架构中的 Lane 优先级模型如何支持并发渲染中断与饥饿避免？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q194",
+      "category": "refusal",
+      "question": "LLVM 中端优化 Pass 里 GVN 全局值编号与死代码消除 DCE 的先后依赖关系如何？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q195",
+      "category": "refusal",
+      "question": "通信原理中 LDPC 稀疏校验矩阵在 Tanner 图里消除短环 4 的构造准则有哪些？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q196",
+      "category": "refusal",
+      "question": "5G NR 物理层采用极化码 Polar Code 时 SCL 列表译码与 CRC 校验级联增益来自哪里？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q197",
+      "category": "refusal",
+      "question": "华为昇腾 MindSpeed-MM 框架训练多模态模型时梯度累积步数与全局批大小的换算公式是什么？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q198",
+      "category": "refusal",
+      "question": "中国证监会 2026 年修订的融券保证金比例与量化高频交易申报费收费阶梯分别是多少？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q199",
+      "category": "refusal",
+      "question": "我国《民法典》合同编中标的物毁损灭失风险在买受人受领迟延后何时发生转移？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    },
+    {
+      "qid": "Q200",
+      "category": "refusal",
+      "question": "2027 年国家医保目录谈判中创新药简易续约降幅公式与触发阈值是多少？",
+      "answerable": false,
+      "gold": [],
+      "note": "out_of_domain"
+    }
+  ]
+}

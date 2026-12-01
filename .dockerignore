@@ -1,0 +1,15 @@
+.env
+.env.*
+.git/
+.venv/
+.cache/
+dist/
+data/corpus/raw/
+data/rag.db*
+data/playground.db*
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.coverage
+*.egg-info/
+.workflow/

@@ -6204,11 +6204,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <span id="present-label">演示</span>
     </button>
     </div>
-    <button id="code-analysis-info" class="analysis-entry" type="button"
-            aria-haspopup="dialog" aria-expanded="false" aria-controls="code-analysis-dialog">
-      <span class="analysis-entry-icon" aria-hidden="true"></span>
-      <span>架构诊断</span>
-    </button>
     <div class="export-wrap">
       <button id="btn-export" type="button"
               title="导出图表（E）"
@@ -6948,38 +6943,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     </details>
   </footer>
 
-  <dialog id="code-analysis-dialog" class="no-print" aria-labelledby="code-analysis-title">
-    <header class="analysis-info-header">
-      <span class="analysis-info-mark" aria-hidden="true"></span>
-      <div class="analysis-info-heading">
-        <h2 id="code-analysis-title">架构诊断</h2>
-        <p class="analysis-info-badge">Archify 自带，在本机运行</p>
-      </div>
-      <form method="dialog">
-        <button class="analysis-info-close" type="submit" aria-label="关闭" autofocus><span class="analysis-info-glyph" aria-hidden="true"></span></button>
-      </form>
-    </header>
-    <ul class="analysis-info-features">
-      <li data-feature="star"><span class="analysis-info-icon" aria-hidden="true"></span><span class="analysis-info-copy"><strong>环形星图</strong> <span>用环形星图查看文件和函数之间的依赖关系。</span></span></li>
-      <li data-feature="model"><span class="analysis-info-icon" aria-hidden="true"></span><span class="analysis-info-copy"><strong>可旋转 3D 模型</strong> <span>旋转 3D 模型，查看各模块是怎么连在一起的。</span></span></li>
-      <li data-feature="counts"><span class="analysis-info-icon" aria-hidden="true"></span><span class="analysis-info-copy"><strong>组件问题数</strong> <span>在这张图上查看各组件的问题数，找出依赖最密集的区域、循环依赖，以及图中没画出的依赖。</span></span></li>
-      <li data-feature="fix"><span class="analysis-info-icon" aria-hidden="true"></span><span class="analysis-info-copy"><strong>源码与 AI 修复</strong> <span>每条发现都能点开查看对应的源码，也能交给 AI 作为修复任务。</span></span></li>
-    </ul>
-    <section class="analysis-info-start">
-      <p class="analysis-info-ask">对你的 AI 助手说：</p>
-      <div class="analysis-info-bubble">
-        <div class="analysis-info-prompt">
-          <p><q id="code-analysis-prompt">用 Archify 为当前项目生成架构图，并启动架构诊断</q></p>
-        </div>
-        <button id="code-analysis-copy" type="button">
-          <span class="analysis-info-glyph" aria-hidden="true"></span>
-          <span>复制提示词</span>
-        </button>
-      </div>
-      <div id="code-analysis-copy-status" role="status"></div>
-    </section>
-  </dialog>
-
   <script>
     var Archify = {};
     var archifyI18nData = (function () {
@@ -7051,36 +7014,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       }
       return Promise.resolve(fallbackCopy());
     }
-
-    (function () {
-      var trigger = document.getElementById('code-analysis-info');
-      if (!trigger) return;
-      var dialog = document.getElementById('code-analysis-dialog');
-      var status = document.getElementById('code-analysis-copy-status');
-      trigger.addEventListener('click', function () {
-        status.textContent = '';
-        dialog.showModal();
-        trigger.setAttribute('aria-expanded', 'true');
-      });
-      dialog.addEventListener('close', function () {
-        trigger.setAttribute('aria-expanded', 'false');
-        trigger.focus({ preventScroll: true });
-      });
-      // Keep Viewer shortcuts outside the modal while allowing native dialog keys.
-      dialog.addEventListener('keydown', function (event) { event.stopPropagation(); });
-      dialog.addEventListener('click', function (event) {
-        if (event.target !== dialog) return;
-        var bounds = dialog.getBoundingClientRect();
-        if (event.clientX < bounds.left || event.clientX > bounds.right ||
-            event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
-      });
-      document.getElementById('code-analysis-copy').addEventListener('click', function () {
-        var prompt = document.getElementById('code-analysis-prompt').textContent;
-        copyReaderText(prompt, dialog).then(function (copied) {
-          status.textContent = viewerText(copied ? 'viewer.common.copied' : 'viewer.common.copyFailed');
-        });
-      });
-    })();
 
     (function () {
       var menu = document.getElementById('page-feedback-menu');
